@@ -1,0 +1,5 @@
+# Rights and release notice
+
+This is a GitHub-ready **release candidate**, not an uploaded or formally licensed software release. The project owner should approve publication and select a code licence (for example MIT) before making the repository public. No third-party source data or materials are relicensed by this repository; their original terms remain applicable. The public data projection and numerical results carry the source attributions in `docs/SOURCES_AND_RIGHTS.md`. No blanket CC or MIT licence is asserted over the data or documents. Do not imply endorsement by any source provider. This package does not contain RAND worksheets, raw OECD/ADB/World Bank/AidData records, original source PDFs, private database, or checkpoint archives. The repository is not a substitute for the source providers' data.
+
+R16 adds the project’s own research PDFs and figures and minimal numerical chart inputs. These are not third-party source documents. The paper and figures inherit their cited source qualifications. No code licence is selected on behalf of the owner.

@@ -1,0 +1,66 @@
+file,field,type,definition
+data/crs_coverage.csv,year,integer,CRS reporting year
+data/crs_coverage.csv,bangladesh_rows,integer,Bangladesh CRS source rows in uploaded snapshot; not project count
+data/crs_coverage.csv,candidate_rows,integer,Initial keyword-screened source rows; not verified eligibility
+data/crs_coverage.csv,coverage_note,string,Reporting coverage qualification
+data/ledger_source_counts.csv,source_family,string,"Analytical lineage family, not proof of independent source"
+data/ledger_source_counts.csv,observations,integer,"Count of included structured observations, not distinct projects"
+data/selected_observations.csv,obs_id,string,Unique inherited analytical observation key
+data/selected_observations.csv,event_id,string,Canonical event key; different currency legs may share an event
+data/selected_observations.csv,bucket,string,Named compatible measurement group; never sum across groups
+data/selected_observations.csv,project_id,string,"Inherited case identity, not a market census"
+data/selected_observations.csv,tier,enum,"T1 dedicated AI, T2 enabling, T3 complementary; none of the selected rows is T1"
+data/selected_observations.csv,measure_family,enum,Type of financial quantity; not interchangeable across types
+data/selected_observations.csv,currency,enum,Original/reporting currency; USD_reported means USD equivalent as reported
+data/selected_observations.csv,price_basis,string,Original or reported valuation basis; no conversion introduced
+data/selected_observations.csv,amount_base,decimal string,Amount in base units of currency; no millions scaling; exact decimal
+data/selected_observations.csv,when_text,string,Original reporting date or fiscal period; date precision varies
+data/selected_observations.csv,stage,string,Reported financial lifecycle stage
+data/selected_observations.csv,baseline,decimal,"Inherited 0–100 baseline confidence heuristic, not probability"
+data/selected_observations.csv,attribution_first,decimal,Inherited attribution-weighted confidence heuristic
+data/selected_observations.csv,source_first,decimal,Inherited source-weighted confidence heuristic
+data/selected_observations.csv,no_corroboration_weight,decimal,Inherited heuristic with no corroboration weight
+data/selected_observations.csv,source_family,string,"Analytical lineage family, not proof of independent source"
+data/selected_observations.csv,source_attribution,string,Origin of selected monetary value and rights notice
+data/selected_observations.csv,source_url,URL,Source landing/document link; may require access or have changed
+data/selected_observations.csv,source_locator,string,Document location/qualification for evidence
+expected/approved_measurements.csv,bucket,string,Named compatible measurement group; never sum across groups
+expected/approved_measurements.csv,tier,enum,"T1 dedicated AI, T2 enabling, T3 complementary; none of the selected rows is T1"
+expected/approved_measurements.csv,measure_family,enum,Type of financial quantity; not interchangeable across types
+expected/approved_measurements.csv,currency,enum,Original/reporting currency; USD_reported means USD equivalent as reported
+expected/approved_measurements.csv,price_basis,string,Original or reported valuation basis; no conversion introduced
+expected/approved_measurements.csv,amount,decimal string,Exact selected bucket amount; no cross-bucket addition
+expected/approved_measurements.csv,observations,integer,"Count of included structured observations, not distinct projects"
+expected/approved_measurements.csv,projects,integer,Count of distinct project identities in a bucket
+expected/scenario_bucket_results.csv,scenario_id,string,Unique deterministic scenario ID
+expected/scenario_bucket_results.csv,bucket,string,Named compatible measurement group; never sum across groups
+expected/scenario_bucket_results.csv,currency,enum,Original/reporting currency; USD_reported means USD equivalent as reported
+expected/scenario_bucket_results.csv,amount,decimal string,Exact selected bucket amount; no cross-bucket addition
+expected/scenario_bucket_results.csv,observations,integer,"Count of included structured observations, not distinct projects"
+expected/scenario_counts.csv,scenario_id,string,Unique deterministic scenario ID
+expected/scenario_counts.csv,tier_rule,enum,Infrastructure eligibility boundary
+expected/scenario_counts.csv,boundary,enum,Financial measurement boundary
+expected/scenario_counts.csv,scheme,enum,Confidence weighting scheme
+expected/scenario_counts.csv,threshold,integer,Minimum heuristic score used in scenario
+expected/scenario_counts.csv,omitted_source,string,Omitted source family or none
+expected/scenario_counts.csv,retained_observations,integer,Number of observations retained by all scenario filters
+expected/scenario_counts.csv,retained_projects,integer,Number of distinct project identities represented by retained observations
+expected/scenario_counts.csv,complete_buckets,integer,Groups whose every observation survives; zero groups is not zero money
+data/figure_inputs/cable_annual_cost_and_receipts.csv,fiscal_year,string,Company financial year
+data/figure_inputs/cable_annual_cost_and_receipts.csv,cwip_additions_bdt,decimal,"Reported capital work in progress additions, BDT"
+data/figure_inputs/cable_annual_cost_and_receipts.csv,government_loan_receipts_bdt,decimal,"Reported government development loan receipts, BDT; blank means unreported"
+data/figure_inputs/cable_annual_cost_and_receipts.csv,government_equity_money_receipts_bdt,decimal,"Reported government equity money receipts, BDT; blank means unreported"
+data/figure_inputs/chinese_loan_execution.csv,project_id,string,"AidData project identifier, used for matching the three plotted series"
+data/figure_inputs/chinese_loan_execution.csv,as_of,date,Date of cumulative snapshot
+data/figure_inputs/chinese_loan_execution.csv,ratio_pct,decimal,"Cumulative disbursement divided by original commitment, percent"
+data/figure_inputs/confidence_sensitivity.csv,scheme,string,Confidence weighting scheme
+data/figure_inputs/confidence_sensitivity.csv,threshold,integer,Minimum confidence score
+data/figure_inputs/confidence_sensitivity.csv,complete_buckets,integer,Complete financial measurement groups retained
+data/figure_inputs/crs_reporting_coverage.csv,year,integer,CRS reporting year
+data/figure_inputs/crs_reporting_coverage.csv,bangladesh_rows,integer,Observed Bangladesh CRS rows
+data/figure_inputs/ipff_financing_composition.csv,tier,string,"Infrastructure tier; IPFF rows ordered Felicity, Summit, Fiber@Home"
+data/figure_inputs/ipff_financing_composition.csv,equity_share_pct,decimal,"Reported equity divided by project cost, percent"
+data/figure_inputs/ipff_financing_composition.csv,facility_share_pct,decimal,"Reported facility loan divided by project cost, percent"
+data/figure_inputs/ipff_financing_composition.csv,other_share_pct,decimal,"Other reported finance divided by project cost, percent"
+data/figure_inputs/source_family_coverage.csv,source_family,string,Analytical lineage family
+data/figure_inputs/source_family_coverage.csv,approved,integer,Number of selected observations in family

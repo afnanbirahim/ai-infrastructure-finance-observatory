@@ -1,0 +1,1501 @@
+scenario_id,tier_rule,boundary,scheme,threshold,omitted_source,retained_observations,retained_projects,complete_buckets
+S0001,T1_only,all_stage_specific,baseline,50,none,0,0,0
+S0002,T1_only,all_stage_specific,baseline,50,AidData/RAND shared lineage,0,0,0
+S0003,T1_only,all_stage_specific,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S0004,T1_only,all_stage_specific,baseline,50,Bangladesh procurement disclosure,0,0,0
+S0005,T1_only,all_stage_specific,baseline,50,World Bank/IDA,0,0,0
+S0006,T1_only,all_stage_specific,baseline,60,none,0,0,0
+S0007,T1_only,all_stage_specific,baseline,60,AidData/RAND shared lineage,0,0,0
+S0008,T1_only,all_stage_specific,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S0009,T1_only,all_stage_specific,baseline,60,Bangladesh procurement disclosure,0,0,0
+S0010,T1_only,all_stage_specific,baseline,60,World Bank/IDA,0,0,0
+S0011,T1_only,all_stage_specific,baseline,70,none,0,0,0
+S0012,T1_only,all_stage_specific,baseline,70,AidData/RAND shared lineage,0,0,0
+S0013,T1_only,all_stage_specific,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S0014,T1_only,all_stage_specific,baseline,70,Bangladesh procurement disclosure,0,0,0
+S0015,T1_only,all_stage_specific,baseline,70,World Bank/IDA,0,0,0
+S0016,T1_only,all_stage_specific,baseline,80,none,0,0,0
+S0017,T1_only,all_stage_specific,baseline,80,AidData/RAND shared lineage,0,0,0
+S0018,T1_only,all_stage_specific,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S0019,T1_only,all_stage_specific,baseline,80,Bangladesh procurement disclosure,0,0,0
+S0020,T1_only,all_stage_specific,baseline,80,World Bank/IDA,0,0,0
+S0021,T1_only,all_stage_specific,baseline,85,none,0,0,0
+S0022,T1_only,all_stage_specific,baseline,85,AidData/RAND shared lineage,0,0,0
+S0023,T1_only,all_stage_specific,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0024,T1_only,all_stage_specific,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0025,T1_only,all_stage_specific,baseline,85,World Bank/IDA,0,0,0
+S0026,T1_only,all_stage_specific,attribution_first,50,none,0,0,0
+S0027,T1_only,all_stage_specific,attribution_first,50,AidData/RAND shared lineage,0,0,0
+S0028,T1_only,all_stage_specific,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0029,T1_only,all_stage_specific,attribution_first,50,Bangladesh procurement disclosure,0,0,0
+S0030,T1_only,all_stage_specific,attribution_first,50,World Bank/IDA,0,0,0
+S0031,T1_only,all_stage_specific,attribution_first,60,none,0,0,0
+S0032,T1_only,all_stage_specific,attribution_first,60,AidData/RAND shared lineage,0,0,0
+S0033,T1_only,all_stage_specific,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0034,T1_only,all_stage_specific,attribution_first,60,Bangladesh procurement disclosure,0,0,0
+S0035,T1_only,all_stage_specific,attribution_first,60,World Bank/IDA,0,0,0
+S0036,T1_only,all_stage_specific,attribution_first,70,none,0,0,0
+S0037,T1_only,all_stage_specific,attribution_first,70,AidData/RAND shared lineage,0,0,0
+S0038,T1_only,all_stage_specific,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0039,T1_only,all_stage_specific,attribution_first,70,Bangladesh procurement disclosure,0,0,0
+S0040,T1_only,all_stage_specific,attribution_first,70,World Bank/IDA,0,0,0
+S0041,T1_only,all_stage_specific,attribution_first,80,none,0,0,0
+S0042,T1_only,all_stage_specific,attribution_first,80,AidData/RAND shared lineage,0,0,0
+S0043,T1_only,all_stage_specific,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0044,T1_only,all_stage_specific,attribution_first,80,Bangladesh procurement disclosure,0,0,0
+S0045,T1_only,all_stage_specific,attribution_first,80,World Bank/IDA,0,0,0
+S0046,T1_only,all_stage_specific,attribution_first,85,none,0,0,0
+S0047,T1_only,all_stage_specific,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S0048,T1_only,all_stage_specific,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0049,T1_only,all_stage_specific,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S0050,T1_only,all_stage_specific,attribution_first,85,World Bank/IDA,0,0,0
+S0051,T1_only,all_stage_specific,source_first,50,none,0,0,0
+S0052,T1_only,all_stage_specific,source_first,50,AidData/RAND shared lineage,0,0,0
+S0053,T1_only,all_stage_specific,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0054,T1_only,all_stage_specific,source_first,50,Bangladesh procurement disclosure,0,0,0
+S0055,T1_only,all_stage_specific,source_first,50,World Bank/IDA,0,0,0
+S0056,T1_only,all_stage_specific,source_first,60,none,0,0,0
+S0057,T1_only,all_stage_specific,source_first,60,AidData/RAND shared lineage,0,0,0
+S0058,T1_only,all_stage_specific,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0059,T1_only,all_stage_specific,source_first,60,Bangladesh procurement disclosure,0,0,0
+S0060,T1_only,all_stage_specific,source_first,60,World Bank/IDA,0,0,0
+S0061,T1_only,all_stage_specific,source_first,70,none,0,0,0
+S0062,T1_only,all_stage_specific,source_first,70,AidData/RAND shared lineage,0,0,0
+S0063,T1_only,all_stage_specific,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0064,T1_only,all_stage_specific,source_first,70,Bangladesh procurement disclosure,0,0,0
+S0065,T1_only,all_stage_specific,source_first,70,World Bank/IDA,0,0,0
+S0066,T1_only,all_stage_specific,source_first,80,none,0,0,0
+S0067,T1_only,all_stage_specific,source_first,80,AidData/RAND shared lineage,0,0,0
+S0068,T1_only,all_stage_specific,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0069,T1_only,all_stage_specific,source_first,80,Bangladesh procurement disclosure,0,0,0
+S0070,T1_only,all_stage_specific,source_first,80,World Bank/IDA,0,0,0
+S0071,T1_only,all_stage_specific,source_first,85,none,0,0,0
+S0072,T1_only,all_stage_specific,source_first,85,AidData/RAND shared lineage,0,0,0
+S0073,T1_only,all_stage_specific,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0074,T1_only,all_stage_specific,source_first,85,Bangladesh procurement disclosure,0,0,0
+S0075,T1_only,all_stage_specific,source_first,85,World Bank/IDA,0,0,0
+S0076,T1_only,all_stage_specific,no_corroboration_weight,50,none,0,0,0
+S0077,T1_only,all_stage_specific,no_corroboration_weight,50,AidData/RAND shared lineage,0,0,0
+S0078,T1_only,all_stage_specific,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S0079,T1_only,all_stage_specific,no_corroboration_weight,50,Bangladesh procurement disclosure,0,0,0
+S0080,T1_only,all_stage_specific,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0081,T1_only,all_stage_specific,no_corroboration_weight,60,none,0,0,0
+S0082,T1_only,all_stage_specific,no_corroboration_weight,60,AidData/RAND shared lineage,0,0,0
+S0083,T1_only,all_stage_specific,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S0084,T1_only,all_stage_specific,no_corroboration_weight,60,Bangladesh procurement disclosure,0,0,0
+S0085,T1_only,all_stage_specific,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0086,T1_only,all_stage_specific,no_corroboration_weight,70,none,0,0,0
+S0087,T1_only,all_stage_specific,no_corroboration_weight,70,AidData/RAND shared lineage,0,0,0
+S0088,T1_only,all_stage_specific,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S0089,T1_only,all_stage_specific,no_corroboration_weight,70,Bangladesh procurement disclosure,0,0,0
+S0090,T1_only,all_stage_specific,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0091,T1_only,all_stage_specific,no_corroboration_weight,80,none,0,0,0
+S0092,T1_only,all_stage_specific,no_corroboration_weight,80,AidData/RAND shared lineage,0,0,0
+S0093,T1_only,all_stage_specific,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S0094,T1_only,all_stage_specific,no_corroboration_weight,80,Bangladesh procurement disclosure,0,0,0
+S0095,T1_only,all_stage_specific,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0096,T1_only,all_stage_specific,no_corroboration_weight,85,none,0,0,0
+S0097,T1_only,all_stage_specific,no_corroboration_weight,85,AidData/RAND shared lineage,0,0,0
+S0098,T1_only,all_stage_specific,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S0099,T1_only,all_stage_specific,no_corroboration_weight,85,Bangladesh procurement disclosure,0,0,0
+S0100,T1_only,all_stage_specific,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0101,T1_only,financing_only,baseline,50,none,0,0,0
+S0102,T1_only,financing_only,baseline,50,AidData/RAND shared lineage,0,0,0
+S0103,T1_only,financing_only,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S0104,T1_only,financing_only,baseline,50,Bangladesh procurement disclosure,0,0,0
+S0105,T1_only,financing_only,baseline,50,World Bank/IDA,0,0,0
+S0106,T1_only,financing_only,baseline,60,none,0,0,0
+S0107,T1_only,financing_only,baseline,60,AidData/RAND shared lineage,0,0,0
+S0108,T1_only,financing_only,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S0109,T1_only,financing_only,baseline,60,Bangladesh procurement disclosure,0,0,0
+S0110,T1_only,financing_only,baseline,60,World Bank/IDA,0,0,0
+S0111,T1_only,financing_only,baseline,70,none,0,0,0
+S0112,T1_only,financing_only,baseline,70,AidData/RAND shared lineage,0,0,0
+S0113,T1_only,financing_only,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S0114,T1_only,financing_only,baseline,70,Bangladesh procurement disclosure,0,0,0
+S0115,T1_only,financing_only,baseline,70,World Bank/IDA,0,0,0
+S0116,T1_only,financing_only,baseline,80,none,0,0,0
+S0117,T1_only,financing_only,baseline,80,AidData/RAND shared lineage,0,0,0
+S0118,T1_only,financing_only,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S0119,T1_only,financing_only,baseline,80,Bangladesh procurement disclosure,0,0,0
+S0120,T1_only,financing_only,baseline,80,World Bank/IDA,0,0,0
+S0121,T1_only,financing_only,baseline,85,none,0,0,0
+S0122,T1_only,financing_only,baseline,85,AidData/RAND shared lineage,0,0,0
+S0123,T1_only,financing_only,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0124,T1_only,financing_only,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0125,T1_only,financing_only,baseline,85,World Bank/IDA,0,0,0
+S0126,T1_only,financing_only,attribution_first,50,none,0,0,0
+S0127,T1_only,financing_only,attribution_first,50,AidData/RAND shared lineage,0,0,0
+S0128,T1_only,financing_only,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0129,T1_only,financing_only,attribution_first,50,Bangladesh procurement disclosure,0,0,0
+S0130,T1_only,financing_only,attribution_first,50,World Bank/IDA,0,0,0
+S0131,T1_only,financing_only,attribution_first,60,none,0,0,0
+S0132,T1_only,financing_only,attribution_first,60,AidData/RAND shared lineage,0,0,0
+S0133,T1_only,financing_only,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0134,T1_only,financing_only,attribution_first,60,Bangladesh procurement disclosure,0,0,0
+S0135,T1_only,financing_only,attribution_first,60,World Bank/IDA,0,0,0
+S0136,T1_only,financing_only,attribution_first,70,none,0,0,0
+S0137,T1_only,financing_only,attribution_first,70,AidData/RAND shared lineage,0,0,0
+S0138,T1_only,financing_only,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0139,T1_only,financing_only,attribution_first,70,Bangladesh procurement disclosure,0,0,0
+S0140,T1_only,financing_only,attribution_first,70,World Bank/IDA,0,0,0
+S0141,T1_only,financing_only,attribution_first,80,none,0,0,0
+S0142,T1_only,financing_only,attribution_first,80,AidData/RAND shared lineage,0,0,0
+S0143,T1_only,financing_only,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0144,T1_only,financing_only,attribution_first,80,Bangladesh procurement disclosure,0,0,0
+S0145,T1_only,financing_only,attribution_first,80,World Bank/IDA,0,0,0
+S0146,T1_only,financing_only,attribution_first,85,none,0,0,0
+S0147,T1_only,financing_only,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S0148,T1_only,financing_only,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0149,T1_only,financing_only,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S0150,T1_only,financing_only,attribution_first,85,World Bank/IDA,0,0,0
+S0151,T1_only,financing_only,source_first,50,none,0,0,0
+S0152,T1_only,financing_only,source_first,50,AidData/RAND shared lineage,0,0,0
+S0153,T1_only,financing_only,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0154,T1_only,financing_only,source_first,50,Bangladesh procurement disclosure,0,0,0
+S0155,T1_only,financing_only,source_first,50,World Bank/IDA,0,0,0
+S0156,T1_only,financing_only,source_first,60,none,0,0,0
+S0157,T1_only,financing_only,source_first,60,AidData/RAND shared lineage,0,0,0
+S0158,T1_only,financing_only,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0159,T1_only,financing_only,source_first,60,Bangladesh procurement disclosure,0,0,0
+S0160,T1_only,financing_only,source_first,60,World Bank/IDA,0,0,0
+S0161,T1_only,financing_only,source_first,70,none,0,0,0
+S0162,T1_only,financing_only,source_first,70,AidData/RAND shared lineage,0,0,0
+S0163,T1_only,financing_only,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0164,T1_only,financing_only,source_first,70,Bangladesh procurement disclosure,0,0,0
+S0165,T1_only,financing_only,source_first,70,World Bank/IDA,0,0,0
+S0166,T1_only,financing_only,source_first,80,none,0,0,0
+S0167,T1_only,financing_only,source_first,80,AidData/RAND shared lineage,0,0,0
+S0168,T1_only,financing_only,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0169,T1_only,financing_only,source_first,80,Bangladesh procurement disclosure,0,0,0
+S0170,T1_only,financing_only,source_first,80,World Bank/IDA,0,0,0
+S0171,T1_only,financing_only,source_first,85,none,0,0,0
+S0172,T1_only,financing_only,source_first,85,AidData/RAND shared lineage,0,0,0
+S0173,T1_only,financing_only,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0174,T1_only,financing_only,source_first,85,Bangladesh procurement disclosure,0,0,0
+S0175,T1_only,financing_only,source_first,85,World Bank/IDA,0,0,0
+S0176,T1_only,financing_only,no_corroboration_weight,50,none,0,0,0
+S0177,T1_only,financing_only,no_corroboration_weight,50,AidData/RAND shared lineage,0,0,0
+S0178,T1_only,financing_only,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S0179,T1_only,financing_only,no_corroboration_weight,50,Bangladesh procurement disclosure,0,0,0
+S0180,T1_only,financing_only,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0181,T1_only,financing_only,no_corroboration_weight,60,none,0,0,0
+S0182,T1_only,financing_only,no_corroboration_weight,60,AidData/RAND shared lineage,0,0,0
+S0183,T1_only,financing_only,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S0184,T1_only,financing_only,no_corroboration_weight,60,Bangladesh procurement disclosure,0,0,0
+S0185,T1_only,financing_only,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0186,T1_only,financing_only,no_corroboration_weight,70,none,0,0,0
+S0187,T1_only,financing_only,no_corroboration_weight,70,AidData/RAND shared lineage,0,0,0
+S0188,T1_only,financing_only,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S0189,T1_only,financing_only,no_corroboration_weight,70,Bangladesh procurement disclosure,0,0,0
+S0190,T1_only,financing_only,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0191,T1_only,financing_only,no_corroboration_weight,80,none,0,0,0
+S0192,T1_only,financing_only,no_corroboration_weight,80,AidData/RAND shared lineage,0,0,0
+S0193,T1_only,financing_only,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S0194,T1_only,financing_only,no_corroboration_weight,80,Bangladesh procurement disclosure,0,0,0
+S0195,T1_only,financing_only,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0196,T1_only,financing_only,no_corroboration_weight,85,none,0,0,0
+S0197,T1_only,financing_only,no_corroboration_weight,85,AidData/RAND shared lineage,0,0,0
+S0198,T1_only,financing_only,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S0199,T1_only,financing_only,no_corroboration_weight,85,Bangladesh procurement disclosure,0,0,0
+S0200,T1_only,financing_only,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0201,T1_only,observed_transfers_only,baseline,50,none,0,0,0
+S0202,T1_only,observed_transfers_only,baseline,50,AidData/RAND shared lineage,0,0,0
+S0203,T1_only,observed_transfers_only,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S0204,T1_only,observed_transfers_only,baseline,50,Bangladesh procurement disclosure,0,0,0
+S0205,T1_only,observed_transfers_only,baseline,50,World Bank/IDA,0,0,0
+S0206,T1_only,observed_transfers_only,baseline,60,none,0,0,0
+S0207,T1_only,observed_transfers_only,baseline,60,AidData/RAND shared lineage,0,0,0
+S0208,T1_only,observed_transfers_only,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S0209,T1_only,observed_transfers_only,baseline,60,Bangladesh procurement disclosure,0,0,0
+S0210,T1_only,observed_transfers_only,baseline,60,World Bank/IDA,0,0,0
+S0211,T1_only,observed_transfers_only,baseline,70,none,0,0,0
+S0212,T1_only,observed_transfers_only,baseline,70,AidData/RAND shared lineage,0,0,0
+S0213,T1_only,observed_transfers_only,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S0214,T1_only,observed_transfers_only,baseline,70,Bangladesh procurement disclosure,0,0,0
+S0215,T1_only,observed_transfers_only,baseline,70,World Bank/IDA,0,0,0
+S0216,T1_only,observed_transfers_only,baseline,80,none,0,0,0
+S0217,T1_only,observed_transfers_only,baseline,80,AidData/RAND shared lineage,0,0,0
+S0218,T1_only,observed_transfers_only,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S0219,T1_only,observed_transfers_only,baseline,80,Bangladesh procurement disclosure,0,0,0
+S0220,T1_only,observed_transfers_only,baseline,80,World Bank/IDA,0,0,0
+S0221,T1_only,observed_transfers_only,baseline,85,none,0,0,0
+S0222,T1_only,observed_transfers_only,baseline,85,AidData/RAND shared lineage,0,0,0
+S0223,T1_only,observed_transfers_only,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0224,T1_only,observed_transfers_only,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0225,T1_only,observed_transfers_only,baseline,85,World Bank/IDA,0,0,0
+S0226,T1_only,observed_transfers_only,attribution_first,50,none,0,0,0
+S0227,T1_only,observed_transfers_only,attribution_first,50,AidData/RAND shared lineage,0,0,0
+S0228,T1_only,observed_transfers_only,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0229,T1_only,observed_transfers_only,attribution_first,50,Bangladesh procurement disclosure,0,0,0
+S0230,T1_only,observed_transfers_only,attribution_first,50,World Bank/IDA,0,0,0
+S0231,T1_only,observed_transfers_only,attribution_first,60,none,0,0,0
+S0232,T1_only,observed_transfers_only,attribution_first,60,AidData/RAND shared lineage,0,0,0
+S0233,T1_only,observed_transfers_only,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0234,T1_only,observed_transfers_only,attribution_first,60,Bangladesh procurement disclosure,0,0,0
+S0235,T1_only,observed_transfers_only,attribution_first,60,World Bank/IDA,0,0,0
+S0236,T1_only,observed_transfers_only,attribution_first,70,none,0,0,0
+S0237,T1_only,observed_transfers_only,attribution_first,70,AidData/RAND shared lineage,0,0,0
+S0238,T1_only,observed_transfers_only,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0239,T1_only,observed_transfers_only,attribution_first,70,Bangladesh procurement disclosure,0,0,0
+S0240,T1_only,observed_transfers_only,attribution_first,70,World Bank/IDA,0,0,0
+S0241,T1_only,observed_transfers_only,attribution_first,80,none,0,0,0
+S0242,T1_only,observed_transfers_only,attribution_first,80,AidData/RAND shared lineage,0,0,0
+S0243,T1_only,observed_transfers_only,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0244,T1_only,observed_transfers_only,attribution_first,80,Bangladesh procurement disclosure,0,0,0
+S0245,T1_only,observed_transfers_only,attribution_first,80,World Bank/IDA,0,0,0
+S0246,T1_only,observed_transfers_only,attribution_first,85,none,0,0,0
+S0247,T1_only,observed_transfers_only,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S0248,T1_only,observed_transfers_only,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0249,T1_only,observed_transfers_only,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S0250,T1_only,observed_transfers_only,attribution_first,85,World Bank/IDA,0,0,0
+S0251,T1_only,observed_transfers_only,source_first,50,none,0,0,0
+S0252,T1_only,observed_transfers_only,source_first,50,AidData/RAND shared lineage,0,0,0
+S0253,T1_only,observed_transfers_only,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0254,T1_only,observed_transfers_only,source_first,50,Bangladesh procurement disclosure,0,0,0
+S0255,T1_only,observed_transfers_only,source_first,50,World Bank/IDA,0,0,0
+S0256,T1_only,observed_transfers_only,source_first,60,none,0,0,0
+S0257,T1_only,observed_transfers_only,source_first,60,AidData/RAND shared lineage,0,0,0
+S0258,T1_only,observed_transfers_only,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0259,T1_only,observed_transfers_only,source_first,60,Bangladesh procurement disclosure,0,0,0
+S0260,T1_only,observed_transfers_only,source_first,60,World Bank/IDA,0,0,0
+S0261,T1_only,observed_transfers_only,source_first,70,none,0,0,0
+S0262,T1_only,observed_transfers_only,source_first,70,AidData/RAND shared lineage,0,0,0
+S0263,T1_only,observed_transfers_only,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0264,T1_only,observed_transfers_only,source_first,70,Bangladesh procurement disclosure,0,0,0
+S0265,T1_only,observed_transfers_only,source_first,70,World Bank/IDA,0,0,0
+S0266,T1_only,observed_transfers_only,source_first,80,none,0,0,0
+S0267,T1_only,observed_transfers_only,source_first,80,AidData/RAND shared lineage,0,0,0
+S0268,T1_only,observed_transfers_only,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0269,T1_only,observed_transfers_only,source_first,80,Bangladesh procurement disclosure,0,0,0
+S0270,T1_only,observed_transfers_only,source_first,80,World Bank/IDA,0,0,0
+S0271,T1_only,observed_transfers_only,source_first,85,none,0,0,0
+S0272,T1_only,observed_transfers_only,source_first,85,AidData/RAND shared lineage,0,0,0
+S0273,T1_only,observed_transfers_only,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0274,T1_only,observed_transfers_only,source_first,85,Bangladesh procurement disclosure,0,0,0
+S0275,T1_only,observed_transfers_only,source_first,85,World Bank/IDA,0,0,0
+S0276,T1_only,observed_transfers_only,no_corroboration_weight,50,none,0,0,0
+S0277,T1_only,observed_transfers_only,no_corroboration_weight,50,AidData/RAND shared lineage,0,0,0
+S0278,T1_only,observed_transfers_only,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S0279,T1_only,observed_transfers_only,no_corroboration_weight,50,Bangladesh procurement disclosure,0,0,0
+S0280,T1_only,observed_transfers_only,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0281,T1_only,observed_transfers_only,no_corroboration_weight,60,none,0,0,0
+S0282,T1_only,observed_transfers_only,no_corroboration_weight,60,AidData/RAND shared lineage,0,0,0
+S0283,T1_only,observed_transfers_only,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S0284,T1_only,observed_transfers_only,no_corroboration_weight,60,Bangladesh procurement disclosure,0,0,0
+S0285,T1_only,observed_transfers_only,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0286,T1_only,observed_transfers_only,no_corroboration_weight,70,none,0,0,0
+S0287,T1_only,observed_transfers_only,no_corroboration_weight,70,AidData/RAND shared lineage,0,0,0
+S0288,T1_only,observed_transfers_only,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S0289,T1_only,observed_transfers_only,no_corroboration_weight,70,Bangladesh procurement disclosure,0,0,0
+S0290,T1_only,observed_transfers_only,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0291,T1_only,observed_transfers_only,no_corroboration_weight,80,none,0,0,0
+S0292,T1_only,observed_transfers_only,no_corroboration_weight,80,AidData/RAND shared lineage,0,0,0
+S0293,T1_only,observed_transfers_only,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S0294,T1_only,observed_transfers_only,no_corroboration_weight,80,Bangladesh procurement disclosure,0,0,0
+S0295,T1_only,observed_transfers_only,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0296,T1_only,observed_transfers_only,no_corroboration_weight,85,none,0,0,0
+S0297,T1_only,observed_transfers_only,no_corroboration_weight,85,AidData/RAND shared lineage,0,0,0
+S0298,T1_only,observed_transfers_only,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S0299,T1_only,observed_transfers_only,no_corroboration_weight,85,Bangladesh procurement disclosure,0,0,0
+S0300,T1_only,observed_transfers_only,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0301,T1_only,strict_core_segment_capital_cost,baseline,50,none,0,0,0
+S0302,T1_only,strict_core_segment_capital_cost,baseline,50,AidData/RAND shared lineage,0,0,0
+S0303,T1_only,strict_core_segment_capital_cost,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S0304,T1_only,strict_core_segment_capital_cost,baseline,50,Bangladesh procurement disclosure,0,0,0
+S0305,T1_only,strict_core_segment_capital_cost,baseline,50,World Bank/IDA,0,0,0
+S0306,T1_only,strict_core_segment_capital_cost,baseline,60,none,0,0,0
+S0307,T1_only,strict_core_segment_capital_cost,baseline,60,AidData/RAND shared lineage,0,0,0
+S0308,T1_only,strict_core_segment_capital_cost,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S0309,T1_only,strict_core_segment_capital_cost,baseline,60,Bangladesh procurement disclosure,0,0,0
+S0310,T1_only,strict_core_segment_capital_cost,baseline,60,World Bank/IDA,0,0,0
+S0311,T1_only,strict_core_segment_capital_cost,baseline,70,none,0,0,0
+S0312,T1_only,strict_core_segment_capital_cost,baseline,70,AidData/RAND shared lineage,0,0,0
+S0313,T1_only,strict_core_segment_capital_cost,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S0314,T1_only,strict_core_segment_capital_cost,baseline,70,Bangladesh procurement disclosure,0,0,0
+S0315,T1_only,strict_core_segment_capital_cost,baseline,70,World Bank/IDA,0,0,0
+S0316,T1_only,strict_core_segment_capital_cost,baseline,80,none,0,0,0
+S0317,T1_only,strict_core_segment_capital_cost,baseline,80,AidData/RAND shared lineage,0,0,0
+S0318,T1_only,strict_core_segment_capital_cost,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S0319,T1_only,strict_core_segment_capital_cost,baseline,80,Bangladesh procurement disclosure,0,0,0
+S0320,T1_only,strict_core_segment_capital_cost,baseline,80,World Bank/IDA,0,0,0
+S0321,T1_only,strict_core_segment_capital_cost,baseline,85,none,0,0,0
+S0322,T1_only,strict_core_segment_capital_cost,baseline,85,AidData/RAND shared lineage,0,0,0
+S0323,T1_only,strict_core_segment_capital_cost,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0324,T1_only,strict_core_segment_capital_cost,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0325,T1_only,strict_core_segment_capital_cost,baseline,85,World Bank/IDA,0,0,0
+S0326,T1_only,strict_core_segment_capital_cost,attribution_first,50,none,0,0,0
+S0327,T1_only,strict_core_segment_capital_cost,attribution_first,50,AidData/RAND shared lineage,0,0,0
+S0328,T1_only,strict_core_segment_capital_cost,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0329,T1_only,strict_core_segment_capital_cost,attribution_first,50,Bangladesh procurement disclosure,0,0,0
+S0330,T1_only,strict_core_segment_capital_cost,attribution_first,50,World Bank/IDA,0,0,0
+S0331,T1_only,strict_core_segment_capital_cost,attribution_first,60,none,0,0,0
+S0332,T1_only,strict_core_segment_capital_cost,attribution_first,60,AidData/RAND shared lineage,0,0,0
+S0333,T1_only,strict_core_segment_capital_cost,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0334,T1_only,strict_core_segment_capital_cost,attribution_first,60,Bangladesh procurement disclosure,0,0,0
+S0335,T1_only,strict_core_segment_capital_cost,attribution_first,60,World Bank/IDA,0,0,0
+S0336,T1_only,strict_core_segment_capital_cost,attribution_first,70,none,0,0,0
+S0337,T1_only,strict_core_segment_capital_cost,attribution_first,70,AidData/RAND shared lineage,0,0,0
+S0338,T1_only,strict_core_segment_capital_cost,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0339,T1_only,strict_core_segment_capital_cost,attribution_first,70,Bangladesh procurement disclosure,0,0,0
+S0340,T1_only,strict_core_segment_capital_cost,attribution_first,70,World Bank/IDA,0,0,0
+S0341,T1_only,strict_core_segment_capital_cost,attribution_first,80,none,0,0,0
+S0342,T1_only,strict_core_segment_capital_cost,attribution_first,80,AidData/RAND shared lineage,0,0,0
+S0343,T1_only,strict_core_segment_capital_cost,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0344,T1_only,strict_core_segment_capital_cost,attribution_first,80,Bangladesh procurement disclosure,0,0,0
+S0345,T1_only,strict_core_segment_capital_cost,attribution_first,80,World Bank/IDA,0,0,0
+S0346,T1_only,strict_core_segment_capital_cost,attribution_first,85,none,0,0,0
+S0347,T1_only,strict_core_segment_capital_cost,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S0348,T1_only,strict_core_segment_capital_cost,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0349,T1_only,strict_core_segment_capital_cost,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S0350,T1_only,strict_core_segment_capital_cost,attribution_first,85,World Bank/IDA,0,0,0
+S0351,T1_only,strict_core_segment_capital_cost,source_first,50,none,0,0,0
+S0352,T1_only,strict_core_segment_capital_cost,source_first,50,AidData/RAND shared lineage,0,0,0
+S0353,T1_only,strict_core_segment_capital_cost,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0354,T1_only,strict_core_segment_capital_cost,source_first,50,Bangladesh procurement disclosure,0,0,0
+S0355,T1_only,strict_core_segment_capital_cost,source_first,50,World Bank/IDA,0,0,0
+S0356,T1_only,strict_core_segment_capital_cost,source_first,60,none,0,0,0
+S0357,T1_only,strict_core_segment_capital_cost,source_first,60,AidData/RAND shared lineage,0,0,0
+S0358,T1_only,strict_core_segment_capital_cost,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0359,T1_only,strict_core_segment_capital_cost,source_first,60,Bangladesh procurement disclosure,0,0,0
+S0360,T1_only,strict_core_segment_capital_cost,source_first,60,World Bank/IDA,0,0,0
+S0361,T1_only,strict_core_segment_capital_cost,source_first,70,none,0,0,0
+S0362,T1_only,strict_core_segment_capital_cost,source_first,70,AidData/RAND shared lineage,0,0,0
+S0363,T1_only,strict_core_segment_capital_cost,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0364,T1_only,strict_core_segment_capital_cost,source_first,70,Bangladesh procurement disclosure,0,0,0
+S0365,T1_only,strict_core_segment_capital_cost,source_first,70,World Bank/IDA,0,0,0
+S0366,T1_only,strict_core_segment_capital_cost,source_first,80,none,0,0,0
+S0367,T1_only,strict_core_segment_capital_cost,source_first,80,AidData/RAND shared lineage,0,0,0
+S0368,T1_only,strict_core_segment_capital_cost,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0369,T1_only,strict_core_segment_capital_cost,source_first,80,Bangladesh procurement disclosure,0,0,0
+S0370,T1_only,strict_core_segment_capital_cost,source_first,80,World Bank/IDA,0,0,0
+S0371,T1_only,strict_core_segment_capital_cost,source_first,85,none,0,0,0
+S0372,T1_only,strict_core_segment_capital_cost,source_first,85,AidData/RAND shared lineage,0,0,0
+S0373,T1_only,strict_core_segment_capital_cost,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0374,T1_only,strict_core_segment_capital_cost,source_first,85,Bangladesh procurement disclosure,0,0,0
+S0375,T1_only,strict_core_segment_capital_cost,source_first,85,World Bank/IDA,0,0,0
+S0376,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,50,none,0,0,0
+S0377,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,50,AidData/RAND shared lineage,0,0,0
+S0378,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S0379,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,50,Bangladesh procurement disclosure,0,0,0
+S0380,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0381,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,60,none,0,0,0
+S0382,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,60,AidData/RAND shared lineage,0,0,0
+S0383,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S0384,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,60,Bangladesh procurement disclosure,0,0,0
+S0385,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0386,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,70,none,0,0,0
+S0387,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,70,AidData/RAND shared lineage,0,0,0
+S0388,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S0389,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,70,Bangladesh procurement disclosure,0,0,0
+S0390,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0391,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,80,none,0,0,0
+S0392,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,80,AidData/RAND shared lineage,0,0,0
+S0393,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S0394,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,80,Bangladesh procurement disclosure,0,0,0
+S0395,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0396,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,85,none,0,0,0
+S0397,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,85,AidData/RAND shared lineage,0,0,0
+S0398,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S0399,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,85,Bangladesh procurement disclosure,0,0,0
+S0400,T1_only,strict_core_segment_capital_cost,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0401,T1_only,exclude_mixed_procurement,baseline,50,none,0,0,0
+S0402,T1_only,exclude_mixed_procurement,baseline,50,AidData/RAND shared lineage,0,0,0
+S0403,T1_only,exclude_mixed_procurement,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S0404,T1_only,exclude_mixed_procurement,baseline,50,Bangladesh procurement disclosure,0,0,0
+S0405,T1_only,exclude_mixed_procurement,baseline,50,World Bank/IDA,0,0,0
+S0406,T1_only,exclude_mixed_procurement,baseline,60,none,0,0,0
+S0407,T1_only,exclude_mixed_procurement,baseline,60,AidData/RAND shared lineage,0,0,0
+S0408,T1_only,exclude_mixed_procurement,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S0409,T1_only,exclude_mixed_procurement,baseline,60,Bangladesh procurement disclosure,0,0,0
+S0410,T1_only,exclude_mixed_procurement,baseline,60,World Bank/IDA,0,0,0
+S0411,T1_only,exclude_mixed_procurement,baseline,70,none,0,0,0
+S0412,T1_only,exclude_mixed_procurement,baseline,70,AidData/RAND shared lineage,0,0,0
+S0413,T1_only,exclude_mixed_procurement,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S0414,T1_only,exclude_mixed_procurement,baseline,70,Bangladesh procurement disclosure,0,0,0
+S0415,T1_only,exclude_mixed_procurement,baseline,70,World Bank/IDA,0,0,0
+S0416,T1_only,exclude_mixed_procurement,baseline,80,none,0,0,0
+S0417,T1_only,exclude_mixed_procurement,baseline,80,AidData/RAND shared lineage,0,0,0
+S0418,T1_only,exclude_mixed_procurement,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S0419,T1_only,exclude_mixed_procurement,baseline,80,Bangladesh procurement disclosure,0,0,0
+S0420,T1_only,exclude_mixed_procurement,baseline,80,World Bank/IDA,0,0,0
+S0421,T1_only,exclude_mixed_procurement,baseline,85,none,0,0,0
+S0422,T1_only,exclude_mixed_procurement,baseline,85,AidData/RAND shared lineage,0,0,0
+S0423,T1_only,exclude_mixed_procurement,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0424,T1_only,exclude_mixed_procurement,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0425,T1_only,exclude_mixed_procurement,baseline,85,World Bank/IDA,0,0,0
+S0426,T1_only,exclude_mixed_procurement,attribution_first,50,none,0,0,0
+S0427,T1_only,exclude_mixed_procurement,attribution_first,50,AidData/RAND shared lineage,0,0,0
+S0428,T1_only,exclude_mixed_procurement,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0429,T1_only,exclude_mixed_procurement,attribution_first,50,Bangladesh procurement disclosure,0,0,0
+S0430,T1_only,exclude_mixed_procurement,attribution_first,50,World Bank/IDA,0,0,0
+S0431,T1_only,exclude_mixed_procurement,attribution_first,60,none,0,0,0
+S0432,T1_only,exclude_mixed_procurement,attribution_first,60,AidData/RAND shared lineage,0,0,0
+S0433,T1_only,exclude_mixed_procurement,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0434,T1_only,exclude_mixed_procurement,attribution_first,60,Bangladesh procurement disclosure,0,0,0
+S0435,T1_only,exclude_mixed_procurement,attribution_first,60,World Bank/IDA,0,0,0
+S0436,T1_only,exclude_mixed_procurement,attribution_first,70,none,0,0,0
+S0437,T1_only,exclude_mixed_procurement,attribution_first,70,AidData/RAND shared lineage,0,0,0
+S0438,T1_only,exclude_mixed_procurement,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0439,T1_only,exclude_mixed_procurement,attribution_first,70,Bangladesh procurement disclosure,0,0,0
+S0440,T1_only,exclude_mixed_procurement,attribution_first,70,World Bank/IDA,0,0,0
+S0441,T1_only,exclude_mixed_procurement,attribution_first,80,none,0,0,0
+S0442,T1_only,exclude_mixed_procurement,attribution_first,80,AidData/RAND shared lineage,0,0,0
+S0443,T1_only,exclude_mixed_procurement,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0444,T1_only,exclude_mixed_procurement,attribution_first,80,Bangladesh procurement disclosure,0,0,0
+S0445,T1_only,exclude_mixed_procurement,attribution_first,80,World Bank/IDA,0,0,0
+S0446,T1_only,exclude_mixed_procurement,attribution_first,85,none,0,0,0
+S0447,T1_only,exclude_mixed_procurement,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S0448,T1_only,exclude_mixed_procurement,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0449,T1_only,exclude_mixed_procurement,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S0450,T1_only,exclude_mixed_procurement,attribution_first,85,World Bank/IDA,0,0,0
+S0451,T1_only,exclude_mixed_procurement,source_first,50,none,0,0,0
+S0452,T1_only,exclude_mixed_procurement,source_first,50,AidData/RAND shared lineage,0,0,0
+S0453,T1_only,exclude_mixed_procurement,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0454,T1_only,exclude_mixed_procurement,source_first,50,Bangladesh procurement disclosure,0,0,0
+S0455,T1_only,exclude_mixed_procurement,source_first,50,World Bank/IDA,0,0,0
+S0456,T1_only,exclude_mixed_procurement,source_first,60,none,0,0,0
+S0457,T1_only,exclude_mixed_procurement,source_first,60,AidData/RAND shared lineage,0,0,0
+S0458,T1_only,exclude_mixed_procurement,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0459,T1_only,exclude_mixed_procurement,source_first,60,Bangladesh procurement disclosure,0,0,0
+S0460,T1_only,exclude_mixed_procurement,source_first,60,World Bank/IDA,0,0,0
+S0461,T1_only,exclude_mixed_procurement,source_first,70,none,0,0,0
+S0462,T1_only,exclude_mixed_procurement,source_first,70,AidData/RAND shared lineage,0,0,0
+S0463,T1_only,exclude_mixed_procurement,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0464,T1_only,exclude_mixed_procurement,source_first,70,Bangladesh procurement disclosure,0,0,0
+S0465,T1_only,exclude_mixed_procurement,source_first,70,World Bank/IDA,0,0,0
+S0466,T1_only,exclude_mixed_procurement,source_first,80,none,0,0,0
+S0467,T1_only,exclude_mixed_procurement,source_first,80,AidData/RAND shared lineage,0,0,0
+S0468,T1_only,exclude_mixed_procurement,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0469,T1_only,exclude_mixed_procurement,source_first,80,Bangladesh procurement disclosure,0,0,0
+S0470,T1_only,exclude_mixed_procurement,source_first,80,World Bank/IDA,0,0,0
+S0471,T1_only,exclude_mixed_procurement,source_first,85,none,0,0,0
+S0472,T1_only,exclude_mixed_procurement,source_first,85,AidData/RAND shared lineage,0,0,0
+S0473,T1_only,exclude_mixed_procurement,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0474,T1_only,exclude_mixed_procurement,source_first,85,Bangladesh procurement disclosure,0,0,0
+S0475,T1_only,exclude_mixed_procurement,source_first,85,World Bank/IDA,0,0,0
+S0476,T1_only,exclude_mixed_procurement,no_corroboration_weight,50,none,0,0,0
+S0477,T1_only,exclude_mixed_procurement,no_corroboration_weight,50,AidData/RAND shared lineage,0,0,0
+S0478,T1_only,exclude_mixed_procurement,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S0479,T1_only,exclude_mixed_procurement,no_corroboration_weight,50,Bangladesh procurement disclosure,0,0,0
+S0480,T1_only,exclude_mixed_procurement,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0481,T1_only,exclude_mixed_procurement,no_corroboration_weight,60,none,0,0,0
+S0482,T1_only,exclude_mixed_procurement,no_corroboration_weight,60,AidData/RAND shared lineage,0,0,0
+S0483,T1_only,exclude_mixed_procurement,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S0484,T1_only,exclude_mixed_procurement,no_corroboration_weight,60,Bangladesh procurement disclosure,0,0,0
+S0485,T1_only,exclude_mixed_procurement,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0486,T1_only,exclude_mixed_procurement,no_corroboration_weight,70,none,0,0,0
+S0487,T1_only,exclude_mixed_procurement,no_corroboration_weight,70,AidData/RAND shared lineage,0,0,0
+S0488,T1_only,exclude_mixed_procurement,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S0489,T1_only,exclude_mixed_procurement,no_corroboration_weight,70,Bangladesh procurement disclosure,0,0,0
+S0490,T1_only,exclude_mixed_procurement,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0491,T1_only,exclude_mixed_procurement,no_corroboration_weight,80,none,0,0,0
+S0492,T1_only,exclude_mixed_procurement,no_corroboration_weight,80,AidData/RAND shared lineage,0,0,0
+S0493,T1_only,exclude_mixed_procurement,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S0494,T1_only,exclude_mixed_procurement,no_corroboration_weight,80,Bangladesh procurement disclosure,0,0,0
+S0495,T1_only,exclude_mixed_procurement,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0496,T1_only,exclude_mixed_procurement,no_corroboration_weight,85,none,0,0,0
+S0497,T1_only,exclude_mixed_procurement,no_corroboration_weight,85,AidData/RAND shared lineage,0,0,0
+S0498,T1_only,exclude_mixed_procurement,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S0499,T1_only,exclude_mixed_procurement,no_corroboration_weight,85,Bangladesh procurement disclosure,0,0,0
+S0500,T1_only,exclude_mixed_procurement,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0501,T1_T2_core,all_stage_specific,baseline,50,none,8,3,5
+S0502,T1_T2_core,all_stage_specific,baseline,50,AidData/RAND shared lineage,7,2,4
+S0503,T1_T2_core,all_stage_specific,baseline,50,Bangladesh Submarine Cables accounts,8,3,5
+S0504,T1_T2_core,all_stage_specific,baseline,50,Bangladesh procurement disclosure,3,2,3
+S0505,T1_T2_core,all_stage_specific,baseline,50,World Bank/IDA,6,2,3
+S0506,T1_T2_core,all_stage_specific,baseline,60,none,8,3,5
+S0507,T1_T2_core,all_stage_specific,baseline,60,AidData/RAND shared lineage,7,2,4
+S0508,T1_T2_core,all_stage_specific,baseline,60,Bangladesh Submarine Cables accounts,8,3,5
+S0509,T1_T2_core,all_stage_specific,baseline,60,Bangladesh procurement disclosure,3,2,3
+S0510,T1_T2_core,all_stage_specific,baseline,60,World Bank/IDA,6,2,3
+S0511,T1_T2_core,all_stage_specific,baseline,70,none,7,3,4
+S0512,T1_T2_core,all_stage_specific,baseline,70,AidData/RAND shared lineage,6,2,3
+S0513,T1_T2_core,all_stage_specific,baseline,70,Bangladesh Submarine Cables accounts,7,3,4
+S0514,T1_T2_core,all_stage_specific,baseline,70,Bangladesh procurement disclosure,3,2,3
+S0515,T1_T2_core,all_stage_specific,baseline,70,World Bank/IDA,5,2,2
+S0516,T1_T2_core,all_stage_specific,baseline,80,none,1,1,1
+S0517,T1_T2_core,all_stage_specific,baseline,80,AidData/RAND shared lineage,1,1,1
+S0518,T1_T2_core,all_stage_specific,baseline,80,Bangladesh Submarine Cables accounts,1,1,1
+S0519,T1_T2_core,all_stage_specific,baseline,80,Bangladesh procurement disclosure,1,1,1
+S0520,T1_T2_core,all_stage_specific,baseline,80,World Bank/IDA,0,0,0
+S0521,T1_T2_core,all_stage_specific,baseline,85,none,0,0,0
+S0522,T1_T2_core,all_stage_specific,baseline,85,AidData/RAND shared lineage,0,0,0
+S0523,T1_T2_core,all_stage_specific,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0524,T1_T2_core,all_stage_specific,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0525,T1_T2_core,all_stage_specific,baseline,85,World Bank/IDA,0,0,0
+S0526,T1_T2_core,all_stage_specific,attribution_first,50,none,8,3,5
+S0527,T1_T2_core,all_stage_specific,attribution_first,50,AidData/RAND shared lineage,7,2,4
+S0528,T1_T2_core,all_stage_specific,attribution_first,50,Bangladesh Submarine Cables accounts,8,3,5
+S0529,T1_T2_core,all_stage_specific,attribution_first,50,Bangladesh procurement disclosure,3,2,3
+S0530,T1_T2_core,all_stage_specific,attribution_first,50,World Bank/IDA,6,2,3
+S0531,T1_T2_core,all_stage_specific,attribution_first,60,none,7,3,4
+S0532,T1_T2_core,all_stage_specific,attribution_first,60,AidData/RAND shared lineage,6,2,3
+S0533,T1_T2_core,all_stage_specific,attribution_first,60,Bangladesh Submarine Cables accounts,7,3,4
+S0534,T1_T2_core,all_stage_specific,attribution_first,60,Bangladesh procurement disclosure,3,2,3
+S0535,T1_T2_core,all_stage_specific,attribution_first,60,World Bank/IDA,5,2,2
+S0536,T1_T2_core,all_stage_specific,attribution_first,70,none,7,3,4
+S0537,T1_T2_core,all_stage_specific,attribution_first,70,AidData/RAND shared lineage,6,2,3
+S0538,T1_T2_core,all_stage_specific,attribution_first,70,Bangladesh Submarine Cables accounts,7,3,4
+S0539,T1_T2_core,all_stage_specific,attribution_first,70,Bangladesh procurement disclosure,3,2,3
+S0540,T1_T2_core,all_stage_specific,attribution_first,70,World Bank/IDA,5,2,2
+S0541,T1_T2_core,all_stage_specific,attribution_first,80,none,2,1,2
+S0542,T1_T2_core,all_stage_specific,attribution_first,80,AidData/RAND shared lineage,2,1,2
+S0543,T1_T2_core,all_stage_specific,attribution_first,80,Bangladesh Submarine Cables accounts,2,1,2
+S0544,T1_T2_core,all_stage_specific,attribution_first,80,Bangladesh procurement disclosure,2,1,2
+S0545,T1_T2_core,all_stage_specific,attribution_first,80,World Bank/IDA,0,0,0
+S0546,T1_T2_core,all_stage_specific,attribution_first,85,none,1,1,1
+S0547,T1_T2_core,all_stage_specific,attribution_first,85,AidData/RAND shared lineage,1,1,1
+S0548,T1_T2_core,all_stage_specific,attribution_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0549,T1_T2_core,all_stage_specific,attribution_first,85,Bangladesh procurement disclosure,1,1,1
+S0550,T1_T2_core,all_stage_specific,attribution_first,85,World Bank/IDA,0,0,0
+S0551,T1_T2_core,all_stage_specific,source_first,50,none,8,3,5
+S0552,T1_T2_core,all_stage_specific,source_first,50,AidData/RAND shared lineage,7,2,4
+S0553,T1_T2_core,all_stage_specific,source_first,50,Bangladesh Submarine Cables accounts,8,3,5
+S0554,T1_T2_core,all_stage_specific,source_first,50,Bangladesh procurement disclosure,3,2,3
+S0555,T1_T2_core,all_stage_specific,source_first,50,World Bank/IDA,6,2,3
+S0556,T1_T2_core,all_stage_specific,source_first,60,none,8,3,5
+S0557,T1_T2_core,all_stage_specific,source_first,60,AidData/RAND shared lineage,7,2,4
+S0558,T1_T2_core,all_stage_specific,source_first,60,Bangladesh Submarine Cables accounts,8,3,5
+S0559,T1_T2_core,all_stage_specific,source_first,60,Bangladesh procurement disclosure,3,2,3
+S0560,T1_T2_core,all_stage_specific,source_first,60,World Bank/IDA,6,2,3
+S0561,T1_T2_core,all_stage_specific,source_first,70,none,8,3,5
+S0562,T1_T2_core,all_stage_specific,source_first,70,AidData/RAND shared lineage,7,2,4
+S0563,T1_T2_core,all_stage_specific,source_first,70,Bangladesh Submarine Cables accounts,8,3,5
+S0564,T1_T2_core,all_stage_specific,source_first,70,Bangladesh procurement disclosure,3,2,3
+S0565,T1_T2_core,all_stage_specific,source_first,70,World Bank/IDA,6,2,3
+S0566,T1_T2_core,all_stage_specific,source_first,80,none,6,2,3
+S0567,T1_T2_core,all_stage_specific,source_first,80,AidData/RAND shared lineage,6,2,3
+S0568,T1_T2_core,all_stage_specific,source_first,80,Bangladesh Submarine Cables accounts,6,2,3
+S0569,T1_T2_core,all_stage_specific,source_first,80,Bangladesh procurement disclosure,2,1,2
+S0570,T1_T2_core,all_stage_specific,source_first,80,World Bank/IDA,4,1,1
+S0571,T1_T2_core,all_stage_specific,source_first,85,none,1,1,1
+S0572,T1_T2_core,all_stage_specific,source_first,85,AidData/RAND shared lineage,1,1,1
+S0573,T1_T2_core,all_stage_specific,source_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0574,T1_T2_core,all_stage_specific,source_first,85,Bangladesh procurement disclosure,1,1,1
+S0575,T1_T2_core,all_stage_specific,source_first,85,World Bank/IDA,0,0,0
+S0576,T1_T2_core,all_stage_specific,no_corroboration_weight,50,none,8,3,5
+S0577,T1_T2_core,all_stage_specific,no_corroboration_weight,50,AidData/RAND shared lineage,7,2,4
+S0578,T1_T2_core,all_stage_specific,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,8,3,5
+S0579,T1_T2_core,all_stage_specific,no_corroboration_weight,50,Bangladesh procurement disclosure,3,2,3
+S0580,T1_T2_core,all_stage_specific,no_corroboration_weight,50,World Bank/IDA,6,2,3
+S0581,T1_T2_core,all_stage_specific,no_corroboration_weight,60,none,8,3,5
+S0582,T1_T2_core,all_stage_specific,no_corroboration_weight,60,AidData/RAND shared lineage,7,2,4
+S0583,T1_T2_core,all_stage_specific,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,8,3,5
+S0584,T1_T2_core,all_stage_specific,no_corroboration_weight,60,Bangladesh procurement disclosure,3,2,3
+S0585,T1_T2_core,all_stage_specific,no_corroboration_weight,60,World Bank/IDA,6,2,3
+S0586,T1_T2_core,all_stage_specific,no_corroboration_weight,70,none,8,3,5
+S0587,T1_T2_core,all_stage_specific,no_corroboration_weight,70,AidData/RAND shared lineage,7,2,4
+S0588,T1_T2_core,all_stage_specific,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,8,3,5
+S0589,T1_T2_core,all_stage_specific,no_corroboration_weight,70,Bangladesh procurement disclosure,3,2,3
+S0590,T1_T2_core,all_stage_specific,no_corroboration_weight,70,World Bank/IDA,6,2,3
+S0591,T1_T2_core,all_stage_specific,no_corroboration_weight,80,none,7,3,4
+S0592,T1_T2_core,all_stage_specific,no_corroboration_weight,80,AidData/RAND shared lineage,6,2,3
+S0593,T1_T2_core,all_stage_specific,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,7,3,4
+S0594,T1_T2_core,all_stage_specific,no_corroboration_weight,80,Bangladesh procurement disclosure,3,2,3
+S0595,T1_T2_core,all_stage_specific,no_corroboration_weight,80,World Bank/IDA,5,2,2
+S0596,T1_T2_core,all_stage_specific,no_corroboration_weight,85,none,6,2,3
+S0597,T1_T2_core,all_stage_specific,no_corroboration_weight,85,AidData/RAND shared lineage,6,2,3
+S0598,T1_T2_core,all_stage_specific,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,6,2,3
+S0599,T1_T2_core,all_stage_specific,no_corroboration_weight,85,Bangladesh procurement disclosure,2,1,2
+S0600,T1_T2_core,all_stage_specific,no_corroboration_weight,85,World Bank/IDA,4,1,1
+S0601,T1_T2_core,financing_only,baseline,50,none,2,2,2
+S0602,T1_T2_core,financing_only,baseline,50,AidData/RAND shared lineage,1,1,1
+S0603,T1_T2_core,financing_only,baseline,50,Bangladesh Submarine Cables accounts,2,2,2
+S0604,T1_T2_core,financing_only,baseline,50,Bangladesh procurement disclosure,2,2,2
+S0605,T1_T2_core,financing_only,baseline,50,World Bank/IDA,1,1,1
+S0606,T1_T2_core,financing_only,baseline,60,none,2,2,2
+S0607,T1_T2_core,financing_only,baseline,60,AidData/RAND shared lineage,1,1,1
+S0608,T1_T2_core,financing_only,baseline,60,Bangladesh Submarine Cables accounts,2,2,2
+S0609,T1_T2_core,financing_only,baseline,60,Bangladesh procurement disclosure,2,2,2
+S0610,T1_T2_core,financing_only,baseline,60,World Bank/IDA,1,1,1
+S0611,T1_T2_core,financing_only,baseline,70,none,2,2,2
+S0612,T1_T2_core,financing_only,baseline,70,AidData/RAND shared lineage,1,1,1
+S0613,T1_T2_core,financing_only,baseline,70,Bangladesh Submarine Cables accounts,2,2,2
+S0614,T1_T2_core,financing_only,baseline,70,Bangladesh procurement disclosure,2,2,2
+S0615,T1_T2_core,financing_only,baseline,70,World Bank/IDA,1,1,1
+S0616,T1_T2_core,financing_only,baseline,80,none,1,1,1
+S0617,T1_T2_core,financing_only,baseline,80,AidData/RAND shared lineage,1,1,1
+S0618,T1_T2_core,financing_only,baseline,80,Bangladesh Submarine Cables accounts,1,1,1
+S0619,T1_T2_core,financing_only,baseline,80,Bangladesh procurement disclosure,1,1,1
+S0620,T1_T2_core,financing_only,baseline,80,World Bank/IDA,0,0,0
+S0621,T1_T2_core,financing_only,baseline,85,none,0,0,0
+S0622,T1_T2_core,financing_only,baseline,85,AidData/RAND shared lineage,0,0,0
+S0623,T1_T2_core,financing_only,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0624,T1_T2_core,financing_only,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0625,T1_T2_core,financing_only,baseline,85,World Bank/IDA,0,0,0
+S0626,T1_T2_core,financing_only,attribution_first,50,none,2,2,2
+S0627,T1_T2_core,financing_only,attribution_first,50,AidData/RAND shared lineage,1,1,1
+S0628,T1_T2_core,financing_only,attribution_first,50,Bangladesh Submarine Cables accounts,2,2,2
+S0629,T1_T2_core,financing_only,attribution_first,50,Bangladesh procurement disclosure,2,2,2
+S0630,T1_T2_core,financing_only,attribution_first,50,World Bank/IDA,1,1,1
+S0631,T1_T2_core,financing_only,attribution_first,60,none,2,2,2
+S0632,T1_T2_core,financing_only,attribution_first,60,AidData/RAND shared lineage,1,1,1
+S0633,T1_T2_core,financing_only,attribution_first,60,Bangladesh Submarine Cables accounts,2,2,2
+S0634,T1_T2_core,financing_only,attribution_first,60,Bangladesh procurement disclosure,2,2,2
+S0635,T1_T2_core,financing_only,attribution_first,60,World Bank/IDA,1,1,1
+S0636,T1_T2_core,financing_only,attribution_first,70,none,2,2,2
+S0637,T1_T2_core,financing_only,attribution_first,70,AidData/RAND shared lineage,1,1,1
+S0638,T1_T2_core,financing_only,attribution_first,70,Bangladesh Submarine Cables accounts,2,2,2
+S0639,T1_T2_core,financing_only,attribution_first,70,Bangladesh procurement disclosure,2,2,2
+S0640,T1_T2_core,financing_only,attribution_first,70,World Bank/IDA,1,1,1
+S0641,T1_T2_core,financing_only,attribution_first,80,none,1,1,1
+S0642,T1_T2_core,financing_only,attribution_first,80,AidData/RAND shared lineage,1,1,1
+S0643,T1_T2_core,financing_only,attribution_first,80,Bangladesh Submarine Cables accounts,1,1,1
+S0644,T1_T2_core,financing_only,attribution_first,80,Bangladesh procurement disclosure,1,1,1
+S0645,T1_T2_core,financing_only,attribution_first,80,World Bank/IDA,0,0,0
+S0646,T1_T2_core,financing_only,attribution_first,85,none,1,1,1
+S0647,T1_T2_core,financing_only,attribution_first,85,AidData/RAND shared lineage,1,1,1
+S0648,T1_T2_core,financing_only,attribution_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0649,T1_T2_core,financing_only,attribution_first,85,Bangladesh procurement disclosure,1,1,1
+S0650,T1_T2_core,financing_only,attribution_first,85,World Bank/IDA,0,0,0
+S0651,T1_T2_core,financing_only,source_first,50,none,2,2,2
+S0652,T1_T2_core,financing_only,source_first,50,AidData/RAND shared lineage,1,1,1
+S0653,T1_T2_core,financing_only,source_first,50,Bangladesh Submarine Cables accounts,2,2,2
+S0654,T1_T2_core,financing_only,source_first,50,Bangladesh procurement disclosure,2,2,2
+S0655,T1_T2_core,financing_only,source_first,50,World Bank/IDA,1,1,1
+S0656,T1_T2_core,financing_only,source_first,60,none,2,2,2
+S0657,T1_T2_core,financing_only,source_first,60,AidData/RAND shared lineage,1,1,1
+S0658,T1_T2_core,financing_only,source_first,60,Bangladesh Submarine Cables accounts,2,2,2
+S0659,T1_T2_core,financing_only,source_first,60,Bangladesh procurement disclosure,2,2,2
+S0660,T1_T2_core,financing_only,source_first,60,World Bank/IDA,1,1,1
+S0661,T1_T2_core,financing_only,source_first,70,none,2,2,2
+S0662,T1_T2_core,financing_only,source_first,70,AidData/RAND shared lineage,1,1,1
+S0663,T1_T2_core,financing_only,source_first,70,Bangladesh Submarine Cables accounts,2,2,2
+S0664,T1_T2_core,financing_only,source_first,70,Bangladesh procurement disclosure,2,2,2
+S0665,T1_T2_core,financing_only,source_first,70,World Bank/IDA,1,1,1
+S0666,T1_T2_core,financing_only,source_first,80,none,1,1,1
+S0667,T1_T2_core,financing_only,source_first,80,AidData/RAND shared lineage,1,1,1
+S0668,T1_T2_core,financing_only,source_first,80,Bangladesh Submarine Cables accounts,1,1,1
+S0669,T1_T2_core,financing_only,source_first,80,Bangladesh procurement disclosure,1,1,1
+S0670,T1_T2_core,financing_only,source_first,80,World Bank/IDA,0,0,0
+S0671,T1_T2_core,financing_only,source_first,85,none,1,1,1
+S0672,T1_T2_core,financing_only,source_first,85,AidData/RAND shared lineage,1,1,1
+S0673,T1_T2_core,financing_only,source_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0674,T1_T2_core,financing_only,source_first,85,Bangladesh procurement disclosure,1,1,1
+S0675,T1_T2_core,financing_only,source_first,85,World Bank/IDA,0,0,0
+S0676,T1_T2_core,financing_only,no_corroboration_weight,50,none,2,2,2
+S0677,T1_T2_core,financing_only,no_corroboration_weight,50,AidData/RAND shared lineage,1,1,1
+S0678,T1_T2_core,financing_only,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,2,2,2
+S0679,T1_T2_core,financing_only,no_corroboration_weight,50,Bangladesh procurement disclosure,2,2,2
+S0680,T1_T2_core,financing_only,no_corroboration_weight,50,World Bank/IDA,1,1,1
+S0681,T1_T2_core,financing_only,no_corroboration_weight,60,none,2,2,2
+S0682,T1_T2_core,financing_only,no_corroboration_weight,60,AidData/RAND shared lineage,1,1,1
+S0683,T1_T2_core,financing_only,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,2,2,2
+S0684,T1_T2_core,financing_only,no_corroboration_weight,60,Bangladesh procurement disclosure,2,2,2
+S0685,T1_T2_core,financing_only,no_corroboration_weight,60,World Bank/IDA,1,1,1
+S0686,T1_T2_core,financing_only,no_corroboration_weight,70,none,2,2,2
+S0687,T1_T2_core,financing_only,no_corroboration_weight,70,AidData/RAND shared lineage,1,1,1
+S0688,T1_T2_core,financing_only,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,2,2,2
+S0689,T1_T2_core,financing_only,no_corroboration_weight,70,Bangladesh procurement disclosure,2,2,2
+S0690,T1_T2_core,financing_only,no_corroboration_weight,70,World Bank/IDA,1,1,1
+S0691,T1_T2_core,financing_only,no_corroboration_weight,80,none,2,2,2
+S0692,T1_T2_core,financing_only,no_corroboration_weight,80,AidData/RAND shared lineage,1,1,1
+S0693,T1_T2_core,financing_only,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,2,2,2
+S0694,T1_T2_core,financing_only,no_corroboration_weight,80,Bangladesh procurement disclosure,2,2,2
+S0695,T1_T2_core,financing_only,no_corroboration_weight,80,World Bank/IDA,1,1,1
+S0696,T1_T2_core,financing_only,no_corroboration_weight,85,none,1,1,1
+S0697,T1_T2_core,financing_only,no_corroboration_weight,85,AidData/RAND shared lineage,1,1,1
+S0698,T1_T2_core,financing_only,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,1,1,1
+S0699,T1_T2_core,financing_only,no_corroboration_weight,85,Bangladesh procurement disclosure,1,1,1
+S0700,T1_T2_core,financing_only,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0701,T1_T2_core,observed_transfers_only,baseline,50,none,1,1,1
+S0702,T1_T2_core,observed_transfers_only,baseline,50,AidData/RAND shared lineage,1,1,1
+S0703,T1_T2_core,observed_transfers_only,baseline,50,Bangladesh Submarine Cables accounts,1,1,1
+S0704,T1_T2_core,observed_transfers_only,baseline,50,Bangladesh procurement disclosure,1,1,1
+S0705,T1_T2_core,observed_transfers_only,baseline,50,World Bank/IDA,0,0,0
+S0706,T1_T2_core,observed_transfers_only,baseline,60,none,1,1,1
+S0707,T1_T2_core,observed_transfers_only,baseline,60,AidData/RAND shared lineage,1,1,1
+S0708,T1_T2_core,observed_transfers_only,baseline,60,Bangladesh Submarine Cables accounts,1,1,1
+S0709,T1_T2_core,observed_transfers_only,baseline,60,Bangladesh procurement disclosure,1,1,1
+S0710,T1_T2_core,observed_transfers_only,baseline,60,World Bank/IDA,0,0,0
+S0711,T1_T2_core,observed_transfers_only,baseline,70,none,1,1,1
+S0712,T1_T2_core,observed_transfers_only,baseline,70,AidData/RAND shared lineage,1,1,1
+S0713,T1_T2_core,observed_transfers_only,baseline,70,Bangladesh Submarine Cables accounts,1,1,1
+S0714,T1_T2_core,observed_transfers_only,baseline,70,Bangladesh procurement disclosure,1,1,1
+S0715,T1_T2_core,observed_transfers_only,baseline,70,World Bank/IDA,0,0,0
+S0716,T1_T2_core,observed_transfers_only,baseline,80,none,1,1,1
+S0717,T1_T2_core,observed_transfers_only,baseline,80,AidData/RAND shared lineage,1,1,1
+S0718,T1_T2_core,observed_transfers_only,baseline,80,Bangladesh Submarine Cables accounts,1,1,1
+S0719,T1_T2_core,observed_transfers_only,baseline,80,Bangladesh procurement disclosure,1,1,1
+S0720,T1_T2_core,observed_transfers_only,baseline,80,World Bank/IDA,0,0,0
+S0721,T1_T2_core,observed_transfers_only,baseline,85,none,0,0,0
+S0722,T1_T2_core,observed_transfers_only,baseline,85,AidData/RAND shared lineage,0,0,0
+S0723,T1_T2_core,observed_transfers_only,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0724,T1_T2_core,observed_transfers_only,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0725,T1_T2_core,observed_transfers_only,baseline,85,World Bank/IDA,0,0,0
+S0726,T1_T2_core,observed_transfers_only,attribution_first,50,none,1,1,1
+S0727,T1_T2_core,observed_transfers_only,attribution_first,50,AidData/RAND shared lineage,1,1,1
+S0728,T1_T2_core,observed_transfers_only,attribution_first,50,Bangladesh Submarine Cables accounts,1,1,1
+S0729,T1_T2_core,observed_transfers_only,attribution_first,50,Bangladesh procurement disclosure,1,1,1
+S0730,T1_T2_core,observed_transfers_only,attribution_first,50,World Bank/IDA,0,0,0
+S0731,T1_T2_core,observed_transfers_only,attribution_first,60,none,1,1,1
+S0732,T1_T2_core,observed_transfers_only,attribution_first,60,AidData/RAND shared lineage,1,1,1
+S0733,T1_T2_core,observed_transfers_only,attribution_first,60,Bangladesh Submarine Cables accounts,1,1,1
+S0734,T1_T2_core,observed_transfers_only,attribution_first,60,Bangladesh procurement disclosure,1,1,1
+S0735,T1_T2_core,observed_transfers_only,attribution_first,60,World Bank/IDA,0,0,0
+S0736,T1_T2_core,observed_transfers_only,attribution_first,70,none,1,1,1
+S0737,T1_T2_core,observed_transfers_only,attribution_first,70,AidData/RAND shared lineage,1,1,1
+S0738,T1_T2_core,observed_transfers_only,attribution_first,70,Bangladesh Submarine Cables accounts,1,1,1
+S0739,T1_T2_core,observed_transfers_only,attribution_first,70,Bangladesh procurement disclosure,1,1,1
+S0740,T1_T2_core,observed_transfers_only,attribution_first,70,World Bank/IDA,0,0,0
+S0741,T1_T2_core,observed_transfers_only,attribution_first,80,none,1,1,1
+S0742,T1_T2_core,observed_transfers_only,attribution_first,80,AidData/RAND shared lineage,1,1,1
+S0743,T1_T2_core,observed_transfers_only,attribution_first,80,Bangladesh Submarine Cables accounts,1,1,1
+S0744,T1_T2_core,observed_transfers_only,attribution_first,80,Bangladesh procurement disclosure,1,1,1
+S0745,T1_T2_core,observed_transfers_only,attribution_first,80,World Bank/IDA,0,0,0
+S0746,T1_T2_core,observed_transfers_only,attribution_first,85,none,1,1,1
+S0747,T1_T2_core,observed_transfers_only,attribution_first,85,AidData/RAND shared lineage,1,1,1
+S0748,T1_T2_core,observed_transfers_only,attribution_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0749,T1_T2_core,observed_transfers_only,attribution_first,85,Bangladesh procurement disclosure,1,1,1
+S0750,T1_T2_core,observed_transfers_only,attribution_first,85,World Bank/IDA,0,0,0
+S0751,T1_T2_core,observed_transfers_only,source_first,50,none,1,1,1
+S0752,T1_T2_core,observed_transfers_only,source_first,50,AidData/RAND shared lineage,1,1,1
+S0753,T1_T2_core,observed_transfers_only,source_first,50,Bangladesh Submarine Cables accounts,1,1,1
+S0754,T1_T2_core,observed_transfers_only,source_first,50,Bangladesh procurement disclosure,1,1,1
+S0755,T1_T2_core,observed_transfers_only,source_first,50,World Bank/IDA,0,0,0
+S0756,T1_T2_core,observed_transfers_only,source_first,60,none,1,1,1
+S0757,T1_T2_core,observed_transfers_only,source_first,60,AidData/RAND shared lineage,1,1,1
+S0758,T1_T2_core,observed_transfers_only,source_first,60,Bangladesh Submarine Cables accounts,1,1,1
+S0759,T1_T2_core,observed_transfers_only,source_first,60,Bangladesh procurement disclosure,1,1,1
+S0760,T1_T2_core,observed_transfers_only,source_first,60,World Bank/IDA,0,0,0
+S0761,T1_T2_core,observed_transfers_only,source_first,70,none,1,1,1
+S0762,T1_T2_core,observed_transfers_only,source_first,70,AidData/RAND shared lineage,1,1,1
+S0763,T1_T2_core,observed_transfers_only,source_first,70,Bangladesh Submarine Cables accounts,1,1,1
+S0764,T1_T2_core,observed_transfers_only,source_first,70,Bangladesh procurement disclosure,1,1,1
+S0765,T1_T2_core,observed_transfers_only,source_first,70,World Bank/IDA,0,0,0
+S0766,T1_T2_core,observed_transfers_only,source_first,80,none,1,1,1
+S0767,T1_T2_core,observed_transfers_only,source_first,80,AidData/RAND shared lineage,1,1,1
+S0768,T1_T2_core,observed_transfers_only,source_first,80,Bangladesh Submarine Cables accounts,1,1,1
+S0769,T1_T2_core,observed_transfers_only,source_first,80,Bangladesh procurement disclosure,1,1,1
+S0770,T1_T2_core,observed_transfers_only,source_first,80,World Bank/IDA,0,0,0
+S0771,T1_T2_core,observed_transfers_only,source_first,85,none,1,1,1
+S0772,T1_T2_core,observed_transfers_only,source_first,85,AidData/RAND shared lineage,1,1,1
+S0773,T1_T2_core,observed_transfers_only,source_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0774,T1_T2_core,observed_transfers_only,source_first,85,Bangladesh procurement disclosure,1,1,1
+S0775,T1_T2_core,observed_transfers_only,source_first,85,World Bank/IDA,0,0,0
+S0776,T1_T2_core,observed_transfers_only,no_corroboration_weight,50,none,1,1,1
+S0777,T1_T2_core,observed_transfers_only,no_corroboration_weight,50,AidData/RAND shared lineage,1,1,1
+S0778,T1_T2_core,observed_transfers_only,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,1,1,1
+S0779,T1_T2_core,observed_transfers_only,no_corroboration_weight,50,Bangladesh procurement disclosure,1,1,1
+S0780,T1_T2_core,observed_transfers_only,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0781,T1_T2_core,observed_transfers_only,no_corroboration_weight,60,none,1,1,1
+S0782,T1_T2_core,observed_transfers_only,no_corroboration_weight,60,AidData/RAND shared lineage,1,1,1
+S0783,T1_T2_core,observed_transfers_only,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,1,1,1
+S0784,T1_T2_core,observed_transfers_only,no_corroboration_weight,60,Bangladesh procurement disclosure,1,1,1
+S0785,T1_T2_core,observed_transfers_only,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0786,T1_T2_core,observed_transfers_only,no_corroboration_weight,70,none,1,1,1
+S0787,T1_T2_core,observed_transfers_only,no_corroboration_weight,70,AidData/RAND shared lineage,1,1,1
+S0788,T1_T2_core,observed_transfers_only,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,1,1,1
+S0789,T1_T2_core,observed_transfers_only,no_corroboration_weight,70,Bangladesh procurement disclosure,1,1,1
+S0790,T1_T2_core,observed_transfers_only,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0791,T1_T2_core,observed_transfers_only,no_corroboration_weight,80,none,1,1,1
+S0792,T1_T2_core,observed_transfers_only,no_corroboration_weight,80,AidData/RAND shared lineage,1,1,1
+S0793,T1_T2_core,observed_transfers_only,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,1,1,1
+S0794,T1_T2_core,observed_transfers_only,no_corroboration_weight,80,Bangladesh procurement disclosure,1,1,1
+S0795,T1_T2_core,observed_transfers_only,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0796,T1_T2_core,observed_transfers_only,no_corroboration_weight,85,none,1,1,1
+S0797,T1_T2_core,observed_transfers_only,no_corroboration_weight,85,AidData/RAND shared lineage,1,1,1
+S0798,T1_T2_core,observed_transfers_only,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,1,1,1
+S0799,T1_T2_core,observed_transfers_only,no_corroboration_weight,85,Bangladesh procurement disclosure,1,1,1
+S0800,T1_T2_core,observed_transfers_only,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0801,T1_T2_core,strict_core_segment_capital_cost,baseline,50,none,0,0,0
+S0802,T1_T2_core,strict_core_segment_capital_cost,baseline,50,AidData/RAND shared lineage,0,0,0
+S0803,T1_T2_core,strict_core_segment_capital_cost,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S0804,T1_T2_core,strict_core_segment_capital_cost,baseline,50,Bangladesh procurement disclosure,0,0,0
+S0805,T1_T2_core,strict_core_segment_capital_cost,baseline,50,World Bank/IDA,0,0,0
+S0806,T1_T2_core,strict_core_segment_capital_cost,baseline,60,none,0,0,0
+S0807,T1_T2_core,strict_core_segment_capital_cost,baseline,60,AidData/RAND shared lineage,0,0,0
+S0808,T1_T2_core,strict_core_segment_capital_cost,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S0809,T1_T2_core,strict_core_segment_capital_cost,baseline,60,Bangladesh procurement disclosure,0,0,0
+S0810,T1_T2_core,strict_core_segment_capital_cost,baseline,60,World Bank/IDA,0,0,0
+S0811,T1_T2_core,strict_core_segment_capital_cost,baseline,70,none,0,0,0
+S0812,T1_T2_core,strict_core_segment_capital_cost,baseline,70,AidData/RAND shared lineage,0,0,0
+S0813,T1_T2_core,strict_core_segment_capital_cost,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S0814,T1_T2_core,strict_core_segment_capital_cost,baseline,70,Bangladesh procurement disclosure,0,0,0
+S0815,T1_T2_core,strict_core_segment_capital_cost,baseline,70,World Bank/IDA,0,0,0
+S0816,T1_T2_core,strict_core_segment_capital_cost,baseline,80,none,0,0,0
+S0817,T1_T2_core,strict_core_segment_capital_cost,baseline,80,AidData/RAND shared lineage,0,0,0
+S0818,T1_T2_core,strict_core_segment_capital_cost,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S0819,T1_T2_core,strict_core_segment_capital_cost,baseline,80,Bangladesh procurement disclosure,0,0,0
+S0820,T1_T2_core,strict_core_segment_capital_cost,baseline,80,World Bank/IDA,0,0,0
+S0821,T1_T2_core,strict_core_segment_capital_cost,baseline,85,none,0,0,0
+S0822,T1_T2_core,strict_core_segment_capital_cost,baseline,85,AidData/RAND shared lineage,0,0,0
+S0823,T1_T2_core,strict_core_segment_capital_cost,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0824,T1_T2_core,strict_core_segment_capital_cost,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0825,T1_T2_core,strict_core_segment_capital_cost,baseline,85,World Bank/IDA,0,0,0
+S0826,T1_T2_core,strict_core_segment_capital_cost,attribution_first,50,none,0,0,0
+S0827,T1_T2_core,strict_core_segment_capital_cost,attribution_first,50,AidData/RAND shared lineage,0,0,0
+S0828,T1_T2_core,strict_core_segment_capital_cost,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0829,T1_T2_core,strict_core_segment_capital_cost,attribution_first,50,Bangladesh procurement disclosure,0,0,0
+S0830,T1_T2_core,strict_core_segment_capital_cost,attribution_first,50,World Bank/IDA,0,0,0
+S0831,T1_T2_core,strict_core_segment_capital_cost,attribution_first,60,none,0,0,0
+S0832,T1_T2_core,strict_core_segment_capital_cost,attribution_first,60,AidData/RAND shared lineage,0,0,0
+S0833,T1_T2_core,strict_core_segment_capital_cost,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0834,T1_T2_core,strict_core_segment_capital_cost,attribution_first,60,Bangladesh procurement disclosure,0,0,0
+S0835,T1_T2_core,strict_core_segment_capital_cost,attribution_first,60,World Bank/IDA,0,0,0
+S0836,T1_T2_core,strict_core_segment_capital_cost,attribution_first,70,none,0,0,0
+S0837,T1_T2_core,strict_core_segment_capital_cost,attribution_first,70,AidData/RAND shared lineage,0,0,0
+S0838,T1_T2_core,strict_core_segment_capital_cost,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0839,T1_T2_core,strict_core_segment_capital_cost,attribution_first,70,Bangladesh procurement disclosure,0,0,0
+S0840,T1_T2_core,strict_core_segment_capital_cost,attribution_first,70,World Bank/IDA,0,0,0
+S0841,T1_T2_core,strict_core_segment_capital_cost,attribution_first,80,none,0,0,0
+S0842,T1_T2_core,strict_core_segment_capital_cost,attribution_first,80,AidData/RAND shared lineage,0,0,0
+S0843,T1_T2_core,strict_core_segment_capital_cost,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0844,T1_T2_core,strict_core_segment_capital_cost,attribution_first,80,Bangladesh procurement disclosure,0,0,0
+S0845,T1_T2_core,strict_core_segment_capital_cost,attribution_first,80,World Bank/IDA,0,0,0
+S0846,T1_T2_core,strict_core_segment_capital_cost,attribution_first,85,none,0,0,0
+S0847,T1_T2_core,strict_core_segment_capital_cost,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S0848,T1_T2_core,strict_core_segment_capital_cost,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0849,T1_T2_core,strict_core_segment_capital_cost,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S0850,T1_T2_core,strict_core_segment_capital_cost,attribution_first,85,World Bank/IDA,0,0,0
+S0851,T1_T2_core,strict_core_segment_capital_cost,source_first,50,none,0,0,0
+S0852,T1_T2_core,strict_core_segment_capital_cost,source_first,50,AidData/RAND shared lineage,0,0,0
+S0853,T1_T2_core,strict_core_segment_capital_cost,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S0854,T1_T2_core,strict_core_segment_capital_cost,source_first,50,Bangladesh procurement disclosure,0,0,0
+S0855,T1_T2_core,strict_core_segment_capital_cost,source_first,50,World Bank/IDA,0,0,0
+S0856,T1_T2_core,strict_core_segment_capital_cost,source_first,60,none,0,0,0
+S0857,T1_T2_core,strict_core_segment_capital_cost,source_first,60,AidData/RAND shared lineage,0,0,0
+S0858,T1_T2_core,strict_core_segment_capital_cost,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S0859,T1_T2_core,strict_core_segment_capital_cost,source_first,60,Bangladesh procurement disclosure,0,0,0
+S0860,T1_T2_core,strict_core_segment_capital_cost,source_first,60,World Bank/IDA,0,0,0
+S0861,T1_T2_core,strict_core_segment_capital_cost,source_first,70,none,0,0,0
+S0862,T1_T2_core,strict_core_segment_capital_cost,source_first,70,AidData/RAND shared lineage,0,0,0
+S0863,T1_T2_core,strict_core_segment_capital_cost,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S0864,T1_T2_core,strict_core_segment_capital_cost,source_first,70,Bangladesh procurement disclosure,0,0,0
+S0865,T1_T2_core,strict_core_segment_capital_cost,source_first,70,World Bank/IDA,0,0,0
+S0866,T1_T2_core,strict_core_segment_capital_cost,source_first,80,none,0,0,0
+S0867,T1_T2_core,strict_core_segment_capital_cost,source_first,80,AidData/RAND shared lineage,0,0,0
+S0868,T1_T2_core,strict_core_segment_capital_cost,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S0869,T1_T2_core,strict_core_segment_capital_cost,source_first,80,Bangladesh procurement disclosure,0,0,0
+S0870,T1_T2_core,strict_core_segment_capital_cost,source_first,80,World Bank/IDA,0,0,0
+S0871,T1_T2_core,strict_core_segment_capital_cost,source_first,85,none,0,0,0
+S0872,T1_T2_core,strict_core_segment_capital_cost,source_first,85,AidData/RAND shared lineage,0,0,0
+S0873,T1_T2_core,strict_core_segment_capital_cost,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S0874,T1_T2_core,strict_core_segment_capital_cost,source_first,85,Bangladesh procurement disclosure,0,0,0
+S0875,T1_T2_core,strict_core_segment_capital_cost,source_first,85,World Bank/IDA,0,0,0
+S0876,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,50,none,0,0,0
+S0877,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,50,AidData/RAND shared lineage,0,0,0
+S0878,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S0879,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,50,Bangladesh procurement disclosure,0,0,0
+S0880,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,50,World Bank/IDA,0,0,0
+S0881,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,60,none,0,0,0
+S0882,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,60,AidData/RAND shared lineage,0,0,0
+S0883,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S0884,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,60,Bangladesh procurement disclosure,0,0,0
+S0885,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,60,World Bank/IDA,0,0,0
+S0886,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,70,none,0,0,0
+S0887,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,70,AidData/RAND shared lineage,0,0,0
+S0888,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S0889,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,70,Bangladesh procurement disclosure,0,0,0
+S0890,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,70,World Bank/IDA,0,0,0
+S0891,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,80,none,0,0,0
+S0892,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,80,AidData/RAND shared lineage,0,0,0
+S0893,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S0894,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,80,Bangladesh procurement disclosure,0,0,0
+S0895,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,80,World Bank/IDA,0,0,0
+S0896,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,85,none,0,0,0
+S0897,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,85,AidData/RAND shared lineage,0,0,0
+S0898,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S0899,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,85,Bangladesh procurement disclosure,0,0,0
+S0900,T1_T2_core,strict_core_segment_capital_cost,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S0901,T1_T2_core,exclude_mixed_procurement,baseline,50,none,3,2,3
+S0902,T1_T2_core,exclude_mixed_procurement,baseline,50,AidData/RAND shared lineage,2,1,2
+S0903,T1_T2_core,exclude_mixed_procurement,baseline,50,Bangladesh Submarine Cables accounts,3,2,3
+S0904,T1_T2_core,exclude_mixed_procurement,baseline,50,Bangladesh procurement disclosure,3,2,3
+S0905,T1_T2_core,exclude_mixed_procurement,baseline,50,World Bank/IDA,1,1,1
+S0906,T1_T2_core,exclude_mixed_procurement,baseline,60,none,3,2,3
+S0907,T1_T2_core,exclude_mixed_procurement,baseline,60,AidData/RAND shared lineage,2,1,2
+S0908,T1_T2_core,exclude_mixed_procurement,baseline,60,Bangladesh Submarine Cables accounts,3,2,3
+S0909,T1_T2_core,exclude_mixed_procurement,baseline,60,Bangladesh procurement disclosure,3,2,3
+S0910,T1_T2_core,exclude_mixed_procurement,baseline,60,World Bank/IDA,1,1,1
+S0911,T1_T2_core,exclude_mixed_procurement,baseline,70,none,3,2,3
+S0912,T1_T2_core,exclude_mixed_procurement,baseline,70,AidData/RAND shared lineage,2,1,2
+S0913,T1_T2_core,exclude_mixed_procurement,baseline,70,Bangladesh Submarine Cables accounts,3,2,3
+S0914,T1_T2_core,exclude_mixed_procurement,baseline,70,Bangladesh procurement disclosure,3,2,3
+S0915,T1_T2_core,exclude_mixed_procurement,baseline,70,World Bank/IDA,1,1,1
+S0916,T1_T2_core,exclude_mixed_procurement,baseline,80,none,1,1,1
+S0917,T1_T2_core,exclude_mixed_procurement,baseline,80,AidData/RAND shared lineage,1,1,1
+S0918,T1_T2_core,exclude_mixed_procurement,baseline,80,Bangladesh Submarine Cables accounts,1,1,1
+S0919,T1_T2_core,exclude_mixed_procurement,baseline,80,Bangladesh procurement disclosure,1,1,1
+S0920,T1_T2_core,exclude_mixed_procurement,baseline,80,World Bank/IDA,0,0,0
+S0921,T1_T2_core,exclude_mixed_procurement,baseline,85,none,0,0,0
+S0922,T1_T2_core,exclude_mixed_procurement,baseline,85,AidData/RAND shared lineage,0,0,0
+S0923,T1_T2_core,exclude_mixed_procurement,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S0924,T1_T2_core,exclude_mixed_procurement,baseline,85,Bangladesh procurement disclosure,0,0,0
+S0925,T1_T2_core,exclude_mixed_procurement,baseline,85,World Bank/IDA,0,0,0
+S0926,T1_T2_core,exclude_mixed_procurement,attribution_first,50,none,3,2,3
+S0927,T1_T2_core,exclude_mixed_procurement,attribution_first,50,AidData/RAND shared lineage,2,1,2
+S0928,T1_T2_core,exclude_mixed_procurement,attribution_first,50,Bangladesh Submarine Cables accounts,3,2,3
+S0929,T1_T2_core,exclude_mixed_procurement,attribution_first,50,Bangladesh procurement disclosure,3,2,3
+S0930,T1_T2_core,exclude_mixed_procurement,attribution_first,50,World Bank/IDA,1,1,1
+S0931,T1_T2_core,exclude_mixed_procurement,attribution_first,60,none,3,2,3
+S0932,T1_T2_core,exclude_mixed_procurement,attribution_first,60,AidData/RAND shared lineage,2,1,2
+S0933,T1_T2_core,exclude_mixed_procurement,attribution_first,60,Bangladesh Submarine Cables accounts,3,2,3
+S0934,T1_T2_core,exclude_mixed_procurement,attribution_first,60,Bangladesh procurement disclosure,3,2,3
+S0935,T1_T2_core,exclude_mixed_procurement,attribution_first,60,World Bank/IDA,1,1,1
+S0936,T1_T2_core,exclude_mixed_procurement,attribution_first,70,none,3,2,3
+S0937,T1_T2_core,exclude_mixed_procurement,attribution_first,70,AidData/RAND shared lineage,2,1,2
+S0938,T1_T2_core,exclude_mixed_procurement,attribution_first,70,Bangladesh Submarine Cables accounts,3,2,3
+S0939,T1_T2_core,exclude_mixed_procurement,attribution_first,70,Bangladesh procurement disclosure,3,2,3
+S0940,T1_T2_core,exclude_mixed_procurement,attribution_first,70,World Bank/IDA,1,1,1
+S0941,T1_T2_core,exclude_mixed_procurement,attribution_first,80,none,2,1,2
+S0942,T1_T2_core,exclude_mixed_procurement,attribution_first,80,AidData/RAND shared lineage,2,1,2
+S0943,T1_T2_core,exclude_mixed_procurement,attribution_first,80,Bangladesh Submarine Cables accounts,2,1,2
+S0944,T1_T2_core,exclude_mixed_procurement,attribution_first,80,Bangladesh procurement disclosure,2,1,2
+S0945,T1_T2_core,exclude_mixed_procurement,attribution_first,80,World Bank/IDA,0,0,0
+S0946,T1_T2_core,exclude_mixed_procurement,attribution_first,85,none,1,1,1
+S0947,T1_T2_core,exclude_mixed_procurement,attribution_first,85,AidData/RAND shared lineage,1,1,1
+S0948,T1_T2_core,exclude_mixed_procurement,attribution_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0949,T1_T2_core,exclude_mixed_procurement,attribution_first,85,Bangladesh procurement disclosure,1,1,1
+S0950,T1_T2_core,exclude_mixed_procurement,attribution_first,85,World Bank/IDA,0,0,0
+S0951,T1_T2_core,exclude_mixed_procurement,source_first,50,none,3,2,3
+S0952,T1_T2_core,exclude_mixed_procurement,source_first,50,AidData/RAND shared lineage,2,1,2
+S0953,T1_T2_core,exclude_mixed_procurement,source_first,50,Bangladesh Submarine Cables accounts,3,2,3
+S0954,T1_T2_core,exclude_mixed_procurement,source_first,50,Bangladesh procurement disclosure,3,2,3
+S0955,T1_T2_core,exclude_mixed_procurement,source_first,50,World Bank/IDA,1,1,1
+S0956,T1_T2_core,exclude_mixed_procurement,source_first,60,none,3,2,3
+S0957,T1_T2_core,exclude_mixed_procurement,source_first,60,AidData/RAND shared lineage,2,1,2
+S0958,T1_T2_core,exclude_mixed_procurement,source_first,60,Bangladesh Submarine Cables accounts,3,2,3
+S0959,T1_T2_core,exclude_mixed_procurement,source_first,60,Bangladesh procurement disclosure,3,2,3
+S0960,T1_T2_core,exclude_mixed_procurement,source_first,60,World Bank/IDA,1,1,1
+S0961,T1_T2_core,exclude_mixed_procurement,source_first,70,none,3,2,3
+S0962,T1_T2_core,exclude_mixed_procurement,source_first,70,AidData/RAND shared lineage,2,1,2
+S0963,T1_T2_core,exclude_mixed_procurement,source_first,70,Bangladesh Submarine Cables accounts,3,2,3
+S0964,T1_T2_core,exclude_mixed_procurement,source_first,70,Bangladesh procurement disclosure,3,2,3
+S0965,T1_T2_core,exclude_mixed_procurement,source_first,70,World Bank/IDA,1,1,1
+S0966,T1_T2_core,exclude_mixed_procurement,source_first,80,none,2,1,2
+S0967,T1_T2_core,exclude_mixed_procurement,source_first,80,AidData/RAND shared lineage,2,1,2
+S0968,T1_T2_core,exclude_mixed_procurement,source_first,80,Bangladesh Submarine Cables accounts,2,1,2
+S0969,T1_T2_core,exclude_mixed_procurement,source_first,80,Bangladesh procurement disclosure,2,1,2
+S0970,T1_T2_core,exclude_mixed_procurement,source_first,80,World Bank/IDA,0,0,0
+S0971,T1_T2_core,exclude_mixed_procurement,source_first,85,none,1,1,1
+S0972,T1_T2_core,exclude_mixed_procurement,source_first,85,AidData/RAND shared lineage,1,1,1
+S0973,T1_T2_core,exclude_mixed_procurement,source_first,85,Bangladesh Submarine Cables accounts,1,1,1
+S0974,T1_T2_core,exclude_mixed_procurement,source_first,85,Bangladesh procurement disclosure,1,1,1
+S0975,T1_T2_core,exclude_mixed_procurement,source_first,85,World Bank/IDA,0,0,0
+S0976,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,50,none,3,2,3
+S0977,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,50,AidData/RAND shared lineage,2,1,2
+S0978,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,3,2,3
+S0979,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,50,Bangladesh procurement disclosure,3,2,3
+S0980,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,50,World Bank/IDA,1,1,1
+S0981,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,60,none,3,2,3
+S0982,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,60,AidData/RAND shared lineage,2,1,2
+S0983,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,3,2,3
+S0984,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,60,Bangladesh procurement disclosure,3,2,3
+S0985,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,60,World Bank/IDA,1,1,1
+S0986,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,70,none,3,2,3
+S0987,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,70,AidData/RAND shared lineage,2,1,2
+S0988,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,3,2,3
+S0989,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,70,Bangladesh procurement disclosure,3,2,3
+S0990,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,70,World Bank/IDA,1,1,1
+S0991,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,80,none,3,2,3
+S0992,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,80,AidData/RAND shared lineage,2,1,2
+S0993,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,3,2,3
+S0994,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,80,Bangladesh procurement disclosure,3,2,3
+S0995,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,80,World Bank/IDA,1,1,1
+S0996,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,85,none,2,1,2
+S0997,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,85,AidData/RAND shared lineage,2,1,2
+S0998,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,2,1,2
+S0999,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,85,Bangladesh procurement disclosure,2,1,2
+S1000,T1_T2_core,exclude_mixed_procurement,no_corroboration_weight,85,World Bank/IDA,0,0,0
+S1001,T1_T2_T3_separate,all_stage_specific,baseline,50,none,33,8,15
+S1002,T1_T2_T3_separate,all_stage_specific,baseline,50,AidData/RAND shared lineage,30,5,13
+S1003,T1_T2_T3_separate,all_stage_specific,baseline,50,Bangladesh Submarine Cables accounts,14,7,8
+S1004,T1_T2_T3_separate,all_stage_specific,baseline,50,Bangladesh procurement disclosure,28,7,13
+S1005,T1_T2_T3_separate,all_stage_specific,baseline,50,World Bank/IDA,27,5,11
+S1006,T1_T2_T3_separate,all_stage_specific,baseline,60,none,33,8,15
+S1007,T1_T2_T3_separate,all_stage_specific,baseline,60,AidData/RAND shared lineage,30,5,13
+S1008,T1_T2_T3_separate,all_stage_specific,baseline,60,Bangladesh Submarine Cables accounts,14,7,8
+S1009,T1_T2_T3_separate,all_stage_specific,baseline,60,Bangladesh procurement disclosure,28,7,13
+S1010,T1_T2_T3_separate,all_stage_specific,baseline,60,World Bank/IDA,27,5,11
+S1011,T1_T2_T3_separate,all_stage_specific,baseline,70,none,32,8,14
+S1012,T1_T2_T3_separate,all_stage_specific,baseline,70,AidData/RAND shared lineage,29,5,12
+S1013,T1_T2_T3_separate,all_stage_specific,baseline,70,Bangladesh Submarine Cables accounts,13,7,7
+S1014,T1_T2_T3_separate,all_stage_specific,baseline,70,Bangladesh procurement disclosure,28,7,13
+S1015,T1_T2_T3_separate,all_stage_specific,baseline,70,World Bank/IDA,26,5,10
+S1016,T1_T2_T3_separate,all_stage_specific,baseline,80,none,3,3,2
+S1017,T1_T2_T3_separate,all_stage_specific,baseline,80,AidData/RAND shared lineage,3,3,2
+S1018,T1_T2_T3_separate,all_stage_specific,baseline,80,Bangladesh Submarine Cables accounts,3,3,2
+S1019,T1_T2_T3_separate,all_stage_specific,baseline,80,Bangladesh procurement disclosure,3,3,2
+S1020,T1_T2_T3_separate,all_stage_specific,baseline,80,World Bank/IDA,0,0,0
+S1021,T1_T2_T3_separate,all_stage_specific,baseline,85,none,0,0,0
+S1022,T1_T2_T3_separate,all_stage_specific,baseline,85,AidData/RAND shared lineage,0,0,0
+S1023,T1_T2_T3_separate,all_stage_specific,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S1024,T1_T2_T3_separate,all_stage_specific,baseline,85,Bangladesh procurement disclosure,0,0,0
+S1025,T1_T2_T3_separate,all_stage_specific,baseline,85,World Bank/IDA,0,0,0
+S1026,T1_T2_T3_separate,all_stage_specific,attribution_first,50,none,33,8,15
+S1027,T1_T2_T3_separate,all_stage_specific,attribution_first,50,AidData/RAND shared lineage,30,5,13
+S1028,T1_T2_T3_separate,all_stage_specific,attribution_first,50,Bangladesh Submarine Cables accounts,14,7,8
+S1029,T1_T2_T3_separate,all_stage_specific,attribution_first,50,Bangladesh procurement disclosure,28,7,13
+S1030,T1_T2_T3_separate,all_stage_specific,attribution_first,50,World Bank/IDA,27,5,11
+S1031,T1_T2_T3_separate,all_stage_specific,attribution_first,60,none,32,8,14
+S1032,T1_T2_T3_separate,all_stage_specific,attribution_first,60,AidData/RAND shared lineage,29,5,12
+S1033,T1_T2_T3_separate,all_stage_specific,attribution_first,60,Bangladesh Submarine Cables accounts,13,7,7
+S1034,T1_T2_T3_separate,all_stage_specific,attribution_first,60,Bangladesh procurement disclosure,28,7,13
+S1035,T1_T2_T3_separate,all_stage_specific,attribution_first,60,World Bank/IDA,26,5,10
+S1036,T1_T2_T3_separate,all_stage_specific,attribution_first,70,none,32,8,14
+S1037,T1_T2_T3_separate,all_stage_specific,attribution_first,70,AidData/RAND shared lineage,29,5,12
+S1038,T1_T2_T3_separate,all_stage_specific,attribution_first,70,Bangladesh Submarine Cables accounts,13,7,7
+S1039,T1_T2_T3_separate,all_stage_specific,attribution_first,70,Bangladesh procurement disclosure,28,7,13
+S1040,T1_T2_T3_separate,all_stage_specific,attribution_first,70,World Bank/IDA,26,5,10
+S1041,T1_T2_T3_separate,all_stage_specific,attribution_first,80,none,25,4,11
+S1042,T1_T2_T3_separate,all_stage_specific,attribution_first,80,AidData/RAND shared lineage,25,4,11
+S1043,T1_T2_T3_separate,all_stage_specific,attribution_first,80,Bangladesh Submarine Cables accounts,6,3,4
+S1044,T1_T2_T3_separate,all_stage_specific,attribution_first,80,Bangladesh procurement disclosure,25,4,11
+S1045,T1_T2_T3_separate,all_stage_specific,attribution_first,80,World Bank/IDA,19,1,7
+S1046,T1_T2_T3_separate,all_stage_specific,attribution_first,85,none,3,3,2
+S1047,T1_T2_T3_separate,all_stage_specific,attribution_first,85,AidData/RAND shared lineage,3,3,2
+S1048,T1_T2_T3_separate,all_stage_specific,attribution_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1049,T1_T2_T3_separate,all_stage_specific,attribution_first,85,Bangladesh procurement disclosure,3,3,2
+S1050,T1_T2_T3_separate,all_stage_specific,attribution_first,85,World Bank/IDA,0,0,0
+S1051,T1_T2_T3_separate,all_stage_specific,source_first,50,none,33,8,15
+S1052,T1_T2_T3_separate,all_stage_specific,source_first,50,AidData/RAND shared lineage,30,5,13
+S1053,T1_T2_T3_separate,all_stage_specific,source_first,50,Bangladesh Submarine Cables accounts,14,7,8
+S1054,T1_T2_T3_separate,all_stage_specific,source_first,50,Bangladesh procurement disclosure,28,7,13
+S1055,T1_T2_T3_separate,all_stage_specific,source_first,50,World Bank/IDA,27,5,11
+S1056,T1_T2_T3_separate,all_stage_specific,source_first,60,none,33,8,15
+S1057,T1_T2_T3_separate,all_stage_specific,source_first,60,AidData/RAND shared lineage,30,5,13
+S1058,T1_T2_T3_separate,all_stage_specific,source_first,60,Bangladesh Submarine Cables accounts,14,7,8
+S1059,T1_T2_T3_separate,all_stage_specific,source_first,60,Bangladesh procurement disclosure,28,7,13
+S1060,T1_T2_T3_separate,all_stage_specific,source_first,60,World Bank/IDA,27,5,11
+S1061,T1_T2_T3_separate,all_stage_specific,source_first,70,none,33,8,15
+S1062,T1_T2_T3_separate,all_stage_specific,source_first,70,AidData/RAND shared lineage,30,5,13
+S1063,T1_T2_T3_separate,all_stage_specific,source_first,70,Bangladesh Submarine Cables accounts,14,7,8
+S1064,T1_T2_T3_separate,all_stage_specific,source_first,70,Bangladesh procurement disclosure,28,7,13
+S1065,T1_T2_T3_separate,all_stage_specific,source_first,70,World Bank/IDA,27,5,11
+S1066,T1_T2_T3_separate,all_stage_specific,source_first,80,none,29,5,12
+S1067,T1_T2_T3_separate,all_stage_specific,source_first,80,AidData/RAND shared lineage,29,5,12
+S1068,T1_T2_T3_separate,all_stage_specific,source_first,80,Bangladesh Submarine Cables accounts,10,4,5
+S1069,T1_T2_T3_separate,all_stage_specific,source_first,80,Bangladesh procurement disclosure,25,4,11
+S1070,T1_T2_T3_separate,all_stage_specific,source_first,80,World Bank/IDA,23,2,8
+S1071,T1_T2_T3_separate,all_stage_specific,source_first,85,none,3,3,2
+S1072,T1_T2_T3_separate,all_stage_specific,source_first,85,AidData/RAND shared lineage,3,3,2
+S1073,T1_T2_T3_separate,all_stage_specific,source_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1074,T1_T2_T3_separate,all_stage_specific,source_first,85,Bangladesh procurement disclosure,3,3,2
+S1075,T1_T2_T3_separate,all_stage_specific,source_first,85,World Bank/IDA,0,0,0
+S1076,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,50,none,33,8,15
+S1077,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,50,AidData/RAND shared lineage,30,5,13
+S1078,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,14,7,8
+S1079,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,50,Bangladesh procurement disclosure,28,7,13
+S1080,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,50,World Bank/IDA,27,5,11
+S1081,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,60,none,33,8,15
+S1082,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,60,AidData/RAND shared lineage,30,5,13
+S1083,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,14,7,8
+S1084,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,60,Bangladesh procurement disclosure,28,7,13
+S1085,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,60,World Bank/IDA,27,5,11
+S1086,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,70,none,33,8,15
+S1087,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,70,AidData/RAND shared lineage,30,5,13
+S1088,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,14,7,8
+S1089,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,70,Bangladesh procurement disclosure,28,7,13
+S1090,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,70,World Bank/IDA,27,5,11
+S1091,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,80,none,32,8,14
+S1092,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,80,AidData/RAND shared lineage,29,5,12
+S1093,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,13,7,7
+S1094,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,80,Bangladesh procurement disclosure,28,7,13
+S1095,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,80,World Bank/IDA,26,5,10
+S1096,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,85,none,29,5,12
+S1097,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,85,AidData/RAND shared lineage,29,5,12
+S1098,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,10,4,5
+S1099,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,85,Bangladesh procurement disclosure,25,4,11
+S1100,T1_T2_T3_separate,all_stage_specific,no_corroboration_weight,85,World Bank/IDA,23,2,8
+S1101,T1_T2_T3_separate,financing_only,baseline,50,none,14,7,6
+S1102,T1_T2_T3_separate,financing_only,baseline,50,AidData/RAND shared lineage,11,4,4
+S1103,T1_T2_T3_separate,financing_only,baseline,50,Bangladesh Submarine Cables accounts,6,6,4
+S1104,T1_T2_T3_separate,financing_only,baseline,50,Bangladesh procurement disclosure,14,7,6
+S1105,T1_T2_T3_separate,financing_only,baseline,50,World Bank/IDA,11,4,4
+S1106,T1_T2_T3_separate,financing_only,baseline,60,none,14,7,6
+S1107,T1_T2_T3_separate,financing_only,baseline,60,AidData/RAND shared lineage,11,4,4
+S1108,T1_T2_T3_separate,financing_only,baseline,60,Bangladesh Submarine Cables accounts,6,6,4
+S1109,T1_T2_T3_separate,financing_only,baseline,60,Bangladesh procurement disclosure,14,7,6
+S1110,T1_T2_T3_separate,financing_only,baseline,60,World Bank/IDA,11,4,4
+S1111,T1_T2_T3_separate,financing_only,baseline,70,none,14,7,6
+S1112,T1_T2_T3_separate,financing_only,baseline,70,AidData/RAND shared lineage,11,4,4
+S1113,T1_T2_T3_separate,financing_only,baseline,70,Bangladesh Submarine Cables accounts,6,6,4
+S1114,T1_T2_T3_separate,financing_only,baseline,70,Bangladesh procurement disclosure,14,7,6
+S1115,T1_T2_T3_separate,financing_only,baseline,70,World Bank/IDA,11,4,4
+S1116,T1_T2_T3_separate,financing_only,baseline,80,none,3,3,2
+S1117,T1_T2_T3_separate,financing_only,baseline,80,AidData/RAND shared lineage,3,3,2
+S1118,T1_T2_T3_separate,financing_only,baseline,80,Bangladesh Submarine Cables accounts,3,3,2
+S1119,T1_T2_T3_separate,financing_only,baseline,80,Bangladesh procurement disclosure,3,3,2
+S1120,T1_T2_T3_separate,financing_only,baseline,80,World Bank/IDA,0,0,0
+S1121,T1_T2_T3_separate,financing_only,baseline,85,none,0,0,0
+S1122,T1_T2_T3_separate,financing_only,baseline,85,AidData/RAND shared lineage,0,0,0
+S1123,T1_T2_T3_separate,financing_only,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S1124,T1_T2_T3_separate,financing_only,baseline,85,Bangladesh procurement disclosure,0,0,0
+S1125,T1_T2_T3_separate,financing_only,baseline,85,World Bank/IDA,0,0,0
+S1126,T1_T2_T3_separate,financing_only,attribution_first,50,none,14,7,6
+S1127,T1_T2_T3_separate,financing_only,attribution_first,50,AidData/RAND shared lineage,11,4,4
+S1128,T1_T2_T3_separate,financing_only,attribution_first,50,Bangladesh Submarine Cables accounts,6,6,4
+S1129,T1_T2_T3_separate,financing_only,attribution_first,50,Bangladesh procurement disclosure,14,7,6
+S1130,T1_T2_T3_separate,financing_only,attribution_first,50,World Bank/IDA,11,4,4
+S1131,T1_T2_T3_separate,financing_only,attribution_first,60,none,14,7,6
+S1132,T1_T2_T3_separate,financing_only,attribution_first,60,AidData/RAND shared lineage,11,4,4
+S1133,T1_T2_T3_separate,financing_only,attribution_first,60,Bangladesh Submarine Cables accounts,6,6,4
+S1134,T1_T2_T3_separate,financing_only,attribution_first,60,Bangladesh procurement disclosure,14,7,6
+S1135,T1_T2_T3_separate,financing_only,attribution_first,60,World Bank/IDA,11,4,4
+S1136,T1_T2_T3_separate,financing_only,attribution_first,70,none,14,7,6
+S1137,T1_T2_T3_separate,financing_only,attribution_first,70,AidData/RAND shared lineage,11,4,4
+S1138,T1_T2_T3_separate,financing_only,attribution_first,70,Bangladesh Submarine Cables accounts,6,6,4
+S1139,T1_T2_T3_separate,financing_only,attribution_first,70,Bangladesh procurement disclosure,14,7,6
+S1140,T1_T2_T3_separate,financing_only,attribution_first,70,World Bank/IDA,11,4,4
+S1141,T1_T2_T3_separate,financing_only,attribution_first,80,none,11,4,4
+S1142,T1_T2_T3_separate,financing_only,attribution_first,80,AidData/RAND shared lineage,11,4,4
+S1143,T1_T2_T3_separate,financing_only,attribution_first,80,Bangladesh Submarine Cables accounts,3,3,2
+S1144,T1_T2_T3_separate,financing_only,attribution_first,80,Bangladesh procurement disclosure,11,4,4
+S1145,T1_T2_T3_separate,financing_only,attribution_first,80,World Bank/IDA,8,1,2
+S1146,T1_T2_T3_separate,financing_only,attribution_first,85,none,3,3,2
+S1147,T1_T2_T3_separate,financing_only,attribution_first,85,AidData/RAND shared lineage,3,3,2
+S1148,T1_T2_T3_separate,financing_only,attribution_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1149,T1_T2_T3_separate,financing_only,attribution_first,85,Bangladesh procurement disclosure,3,3,2
+S1150,T1_T2_T3_separate,financing_only,attribution_first,85,World Bank/IDA,0,0,0
+S1151,T1_T2_T3_separate,financing_only,source_first,50,none,14,7,6
+S1152,T1_T2_T3_separate,financing_only,source_first,50,AidData/RAND shared lineage,11,4,4
+S1153,T1_T2_T3_separate,financing_only,source_first,50,Bangladesh Submarine Cables accounts,6,6,4
+S1154,T1_T2_T3_separate,financing_only,source_first,50,Bangladesh procurement disclosure,14,7,6
+S1155,T1_T2_T3_separate,financing_only,source_first,50,World Bank/IDA,11,4,4
+S1156,T1_T2_T3_separate,financing_only,source_first,60,none,14,7,6
+S1157,T1_T2_T3_separate,financing_only,source_first,60,AidData/RAND shared lineage,11,4,4
+S1158,T1_T2_T3_separate,financing_only,source_first,60,Bangladesh Submarine Cables accounts,6,6,4
+S1159,T1_T2_T3_separate,financing_only,source_first,60,Bangladesh procurement disclosure,14,7,6
+S1160,T1_T2_T3_separate,financing_only,source_first,60,World Bank/IDA,11,4,4
+S1161,T1_T2_T3_separate,financing_only,source_first,70,none,14,7,6
+S1162,T1_T2_T3_separate,financing_only,source_first,70,AidData/RAND shared lineage,11,4,4
+S1163,T1_T2_T3_separate,financing_only,source_first,70,Bangladesh Submarine Cables accounts,6,6,4
+S1164,T1_T2_T3_separate,financing_only,source_first,70,Bangladesh procurement disclosure,14,7,6
+S1165,T1_T2_T3_separate,financing_only,source_first,70,World Bank/IDA,11,4,4
+S1166,T1_T2_T3_separate,financing_only,source_first,80,none,11,4,4
+S1167,T1_T2_T3_separate,financing_only,source_first,80,AidData/RAND shared lineage,11,4,4
+S1168,T1_T2_T3_separate,financing_only,source_first,80,Bangladesh Submarine Cables accounts,3,3,2
+S1169,T1_T2_T3_separate,financing_only,source_first,80,Bangladesh procurement disclosure,11,4,4
+S1170,T1_T2_T3_separate,financing_only,source_first,80,World Bank/IDA,8,1,2
+S1171,T1_T2_T3_separate,financing_only,source_first,85,none,3,3,2
+S1172,T1_T2_T3_separate,financing_only,source_first,85,AidData/RAND shared lineage,3,3,2
+S1173,T1_T2_T3_separate,financing_only,source_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1174,T1_T2_T3_separate,financing_only,source_first,85,Bangladesh procurement disclosure,3,3,2
+S1175,T1_T2_T3_separate,financing_only,source_first,85,World Bank/IDA,0,0,0
+S1176,T1_T2_T3_separate,financing_only,no_corroboration_weight,50,none,14,7,6
+S1177,T1_T2_T3_separate,financing_only,no_corroboration_weight,50,AidData/RAND shared lineage,11,4,4
+S1178,T1_T2_T3_separate,financing_only,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,6,6,4
+S1179,T1_T2_T3_separate,financing_only,no_corroboration_weight,50,Bangladesh procurement disclosure,14,7,6
+S1180,T1_T2_T3_separate,financing_only,no_corroboration_weight,50,World Bank/IDA,11,4,4
+S1181,T1_T2_T3_separate,financing_only,no_corroboration_weight,60,none,14,7,6
+S1182,T1_T2_T3_separate,financing_only,no_corroboration_weight,60,AidData/RAND shared lineage,11,4,4
+S1183,T1_T2_T3_separate,financing_only,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,6,6,4
+S1184,T1_T2_T3_separate,financing_only,no_corroboration_weight,60,Bangladesh procurement disclosure,14,7,6
+S1185,T1_T2_T3_separate,financing_only,no_corroboration_weight,60,World Bank/IDA,11,4,4
+S1186,T1_T2_T3_separate,financing_only,no_corroboration_weight,70,none,14,7,6
+S1187,T1_T2_T3_separate,financing_only,no_corroboration_weight,70,AidData/RAND shared lineage,11,4,4
+S1188,T1_T2_T3_separate,financing_only,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,6,6,4
+S1189,T1_T2_T3_separate,financing_only,no_corroboration_weight,70,Bangladesh procurement disclosure,14,7,6
+S1190,T1_T2_T3_separate,financing_only,no_corroboration_weight,70,World Bank/IDA,11,4,4
+S1191,T1_T2_T3_separate,financing_only,no_corroboration_weight,80,none,14,7,6
+S1192,T1_T2_T3_separate,financing_only,no_corroboration_weight,80,AidData/RAND shared lineage,11,4,4
+S1193,T1_T2_T3_separate,financing_only,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,6,6,4
+S1194,T1_T2_T3_separate,financing_only,no_corroboration_weight,80,Bangladesh procurement disclosure,14,7,6
+S1195,T1_T2_T3_separate,financing_only,no_corroboration_weight,80,World Bank/IDA,11,4,4
+S1196,T1_T2_T3_separate,financing_only,no_corroboration_weight,85,none,11,4,4
+S1197,T1_T2_T3_separate,financing_only,no_corroboration_weight,85,AidData/RAND shared lineage,11,4,4
+S1198,T1_T2_T3_separate,financing_only,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,3,3,2
+S1199,T1_T2_T3_separate,financing_only,no_corroboration_weight,85,Bangladesh procurement disclosure,11,4,4
+S1200,T1_T2_T3_separate,financing_only,no_corroboration_weight,85,World Bank/IDA,8,1,2
+S1201,T1_T2_T3_separate,observed_transfers_only,baseline,50,none,11,4,4
+S1202,T1_T2_T3_separate,observed_transfers_only,baseline,50,AidData/RAND shared lineage,11,4,4
+S1203,T1_T2_T3_separate,observed_transfers_only,baseline,50,Bangladesh Submarine Cables accounts,3,3,2
+S1204,T1_T2_T3_separate,observed_transfers_only,baseline,50,Bangladesh procurement disclosure,11,4,4
+S1205,T1_T2_T3_separate,observed_transfers_only,baseline,50,World Bank/IDA,8,1,2
+S1206,T1_T2_T3_separate,observed_transfers_only,baseline,60,none,11,4,4
+S1207,T1_T2_T3_separate,observed_transfers_only,baseline,60,AidData/RAND shared lineage,11,4,4
+S1208,T1_T2_T3_separate,observed_transfers_only,baseline,60,Bangladesh Submarine Cables accounts,3,3,2
+S1209,T1_T2_T3_separate,observed_transfers_only,baseline,60,Bangladesh procurement disclosure,11,4,4
+S1210,T1_T2_T3_separate,observed_transfers_only,baseline,60,World Bank/IDA,8,1,2
+S1211,T1_T2_T3_separate,observed_transfers_only,baseline,70,none,11,4,4
+S1212,T1_T2_T3_separate,observed_transfers_only,baseline,70,AidData/RAND shared lineage,11,4,4
+S1213,T1_T2_T3_separate,observed_transfers_only,baseline,70,Bangladesh Submarine Cables accounts,3,3,2
+S1214,T1_T2_T3_separate,observed_transfers_only,baseline,70,Bangladesh procurement disclosure,11,4,4
+S1215,T1_T2_T3_separate,observed_transfers_only,baseline,70,World Bank/IDA,8,1,2
+S1216,T1_T2_T3_separate,observed_transfers_only,baseline,80,none,3,3,2
+S1217,T1_T2_T3_separate,observed_transfers_only,baseline,80,AidData/RAND shared lineage,3,3,2
+S1218,T1_T2_T3_separate,observed_transfers_only,baseline,80,Bangladesh Submarine Cables accounts,3,3,2
+S1219,T1_T2_T3_separate,observed_transfers_only,baseline,80,Bangladesh procurement disclosure,3,3,2
+S1220,T1_T2_T3_separate,observed_transfers_only,baseline,80,World Bank/IDA,0,0,0
+S1221,T1_T2_T3_separate,observed_transfers_only,baseline,85,none,0,0,0
+S1222,T1_T2_T3_separate,observed_transfers_only,baseline,85,AidData/RAND shared lineage,0,0,0
+S1223,T1_T2_T3_separate,observed_transfers_only,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S1224,T1_T2_T3_separate,observed_transfers_only,baseline,85,Bangladesh procurement disclosure,0,0,0
+S1225,T1_T2_T3_separate,observed_transfers_only,baseline,85,World Bank/IDA,0,0,0
+S1226,T1_T2_T3_separate,observed_transfers_only,attribution_first,50,none,11,4,4
+S1227,T1_T2_T3_separate,observed_transfers_only,attribution_first,50,AidData/RAND shared lineage,11,4,4
+S1228,T1_T2_T3_separate,observed_transfers_only,attribution_first,50,Bangladesh Submarine Cables accounts,3,3,2
+S1229,T1_T2_T3_separate,observed_transfers_only,attribution_first,50,Bangladesh procurement disclosure,11,4,4
+S1230,T1_T2_T3_separate,observed_transfers_only,attribution_first,50,World Bank/IDA,8,1,2
+S1231,T1_T2_T3_separate,observed_transfers_only,attribution_first,60,none,11,4,4
+S1232,T1_T2_T3_separate,observed_transfers_only,attribution_first,60,AidData/RAND shared lineage,11,4,4
+S1233,T1_T2_T3_separate,observed_transfers_only,attribution_first,60,Bangladesh Submarine Cables accounts,3,3,2
+S1234,T1_T2_T3_separate,observed_transfers_only,attribution_first,60,Bangladesh procurement disclosure,11,4,4
+S1235,T1_T2_T3_separate,observed_transfers_only,attribution_first,60,World Bank/IDA,8,1,2
+S1236,T1_T2_T3_separate,observed_transfers_only,attribution_first,70,none,11,4,4
+S1237,T1_T2_T3_separate,observed_transfers_only,attribution_first,70,AidData/RAND shared lineage,11,4,4
+S1238,T1_T2_T3_separate,observed_transfers_only,attribution_first,70,Bangladesh Submarine Cables accounts,3,3,2
+S1239,T1_T2_T3_separate,observed_transfers_only,attribution_first,70,Bangladesh procurement disclosure,11,4,4
+S1240,T1_T2_T3_separate,observed_transfers_only,attribution_first,70,World Bank/IDA,8,1,2
+S1241,T1_T2_T3_separate,observed_transfers_only,attribution_first,80,none,11,4,4
+S1242,T1_T2_T3_separate,observed_transfers_only,attribution_first,80,AidData/RAND shared lineage,11,4,4
+S1243,T1_T2_T3_separate,observed_transfers_only,attribution_first,80,Bangladesh Submarine Cables accounts,3,3,2
+S1244,T1_T2_T3_separate,observed_transfers_only,attribution_first,80,Bangladesh procurement disclosure,11,4,4
+S1245,T1_T2_T3_separate,observed_transfers_only,attribution_first,80,World Bank/IDA,8,1,2
+S1246,T1_T2_T3_separate,observed_transfers_only,attribution_first,85,none,3,3,2
+S1247,T1_T2_T3_separate,observed_transfers_only,attribution_first,85,AidData/RAND shared lineage,3,3,2
+S1248,T1_T2_T3_separate,observed_transfers_only,attribution_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1249,T1_T2_T3_separate,observed_transfers_only,attribution_first,85,Bangladesh procurement disclosure,3,3,2
+S1250,T1_T2_T3_separate,observed_transfers_only,attribution_first,85,World Bank/IDA,0,0,0
+S1251,T1_T2_T3_separate,observed_transfers_only,source_first,50,none,11,4,4
+S1252,T1_T2_T3_separate,observed_transfers_only,source_first,50,AidData/RAND shared lineage,11,4,4
+S1253,T1_T2_T3_separate,observed_transfers_only,source_first,50,Bangladesh Submarine Cables accounts,3,3,2
+S1254,T1_T2_T3_separate,observed_transfers_only,source_first,50,Bangladesh procurement disclosure,11,4,4
+S1255,T1_T2_T3_separate,observed_transfers_only,source_first,50,World Bank/IDA,8,1,2
+S1256,T1_T2_T3_separate,observed_transfers_only,source_first,60,none,11,4,4
+S1257,T1_T2_T3_separate,observed_transfers_only,source_first,60,AidData/RAND shared lineage,11,4,4
+S1258,T1_T2_T3_separate,observed_transfers_only,source_first,60,Bangladesh Submarine Cables accounts,3,3,2
+S1259,T1_T2_T3_separate,observed_transfers_only,source_first,60,Bangladesh procurement disclosure,11,4,4
+S1260,T1_T2_T3_separate,observed_transfers_only,source_first,60,World Bank/IDA,8,1,2
+S1261,T1_T2_T3_separate,observed_transfers_only,source_first,70,none,11,4,4
+S1262,T1_T2_T3_separate,observed_transfers_only,source_first,70,AidData/RAND shared lineage,11,4,4
+S1263,T1_T2_T3_separate,observed_transfers_only,source_first,70,Bangladesh Submarine Cables accounts,3,3,2
+S1264,T1_T2_T3_separate,observed_transfers_only,source_first,70,Bangladesh procurement disclosure,11,4,4
+S1265,T1_T2_T3_separate,observed_transfers_only,source_first,70,World Bank/IDA,8,1,2
+S1266,T1_T2_T3_separate,observed_transfers_only,source_first,80,none,11,4,4
+S1267,T1_T2_T3_separate,observed_transfers_only,source_first,80,AidData/RAND shared lineage,11,4,4
+S1268,T1_T2_T3_separate,observed_transfers_only,source_first,80,Bangladesh Submarine Cables accounts,3,3,2
+S1269,T1_T2_T3_separate,observed_transfers_only,source_first,80,Bangladesh procurement disclosure,11,4,4
+S1270,T1_T2_T3_separate,observed_transfers_only,source_first,80,World Bank/IDA,8,1,2
+S1271,T1_T2_T3_separate,observed_transfers_only,source_first,85,none,3,3,2
+S1272,T1_T2_T3_separate,observed_transfers_only,source_first,85,AidData/RAND shared lineage,3,3,2
+S1273,T1_T2_T3_separate,observed_transfers_only,source_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1274,T1_T2_T3_separate,observed_transfers_only,source_first,85,Bangladesh procurement disclosure,3,3,2
+S1275,T1_T2_T3_separate,observed_transfers_only,source_first,85,World Bank/IDA,0,0,0
+S1276,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,50,none,11,4,4
+S1277,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,50,AidData/RAND shared lineage,11,4,4
+S1278,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,3,3,2
+S1279,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,50,Bangladesh procurement disclosure,11,4,4
+S1280,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,50,World Bank/IDA,8,1,2
+S1281,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,60,none,11,4,4
+S1282,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,60,AidData/RAND shared lineage,11,4,4
+S1283,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,3,3,2
+S1284,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,60,Bangladesh procurement disclosure,11,4,4
+S1285,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,60,World Bank/IDA,8,1,2
+S1286,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,70,none,11,4,4
+S1287,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,70,AidData/RAND shared lineage,11,4,4
+S1288,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,3,3,2
+S1289,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,70,Bangladesh procurement disclosure,11,4,4
+S1290,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,70,World Bank/IDA,8,1,2
+S1291,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,80,none,11,4,4
+S1292,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,80,AidData/RAND shared lineage,11,4,4
+S1293,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,3,3,2
+S1294,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,80,Bangladesh procurement disclosure,11,4,4
+S1295,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,80,World Bank/IDA,8,1,2
+S1296,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,85,none,11,4,4
+S1297,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,85,AidData/RAND shared lineage,11,4,4
+S1298,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,3,3,2
+S1299,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,85,Bangladesh procurement disclosure,11,4,4
+S1300,T1_T2_T3_separate,observed_transfers_only,no_corroboration_weight,85,World Bank/IDA,8,1,2
+S1301,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,50,none,7,1,1
+S1302,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,50,AidData/RAND shared lineage,7,1,1
+S1303,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,50,Bangladesh Submarine Cables accounts,0,0,0
+S1304,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,50,Bangladesh procurement disclosure,7,1,1
+S1305,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,50,World Bank/IDA,7,1,1
+S1306,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,60,none,7,1,1
+S1307,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,60,AidData/RAND shared lineage,7,1,1
+S1308,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,60,Bangladesh Submarine Cables accounts,0,0,0
+S1309,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,60,Bangladesh procurement disclosure,7,1,1
+S1310,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,60,World Bank/IDA,7,1,1
+S1311,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,70,none,7,1,1
+S1312,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,70,AidData/RAND shared lineage,7,1,1
+S1313,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,70,Bangladesh Submarine Cables accounts,0,0,0
+S1314,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,70,Bangladesh procurement disclosure,7,1,1
+S1315,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,70,World Bank/IDA,7,1,1
+S1316,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,80,none,0,0,0
+S1317,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,80,AidData/RAND shared lineage,0,0,0
+S1318,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,80,Bangladesh Submarine Cables accounts,0,0,0
+S1319,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,80,Bangladesh procurement disclosure,0,0,0
+S1320,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,80,World Bank/IDA,0,0,0
+S1321,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,85,none,0,0,0
+S1322,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,85,AidData/RAND shared lineage,0,0,0
+S1323,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S1324,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,85,Bangladesh procurement disclosure,0,0,0
+S1325,T1_T2_T3_separate,strict_core_segment_capital_cost,baseline,85,World Bank/IDA,0,0,0
+S1326,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,50,none,7,1,1
+S1327,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,50,AidData/RAND shared lineage,7,1,1
+S1328,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S1329,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,50,Bangladesh procurement disclosure,7,1,1
+S1330,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,50,World Bank/IDA,7,1,1
+S1331,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,60,none,7,1,1
+S1332,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,60,AidData/RAND shared lineage,7,1,1
+S1333,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S1334,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,60,Bangladesh procurement disclosure,7,1,1
+S1335,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,60,World Bank/IDA,7,1,1
+S1336,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,70,none,7,1,1
+S1337,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,70,AidData/RAND shared lineage,7,1,1
+S1338,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S1339,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,70,Bangladesh procurement disclosure,7,1,1
+S1340,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,70,World Bank/IDA,7,1,1
+S1341,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,80,none,7,1,1
+S1342,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,80,AidData/RAND shared lineage,7,1,1
+S1343,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S1344,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,80,Bangladesh procurement disclosure,7,1,1
+S1345,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,80,World Bank/IDA,7,1,1
+S1346,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,85,none,0,0,0
+S1347,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,85,AidData/RAND shared lineage,0,0,0
+S1348,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S1349,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,85,Bangladesh procurement disclosure,0,0,0
+S1350,T1_T2_T3_separate,strict_core_segment_capital_cost,attribution_first,85,World Bank/IDA,0,0,0
+S1351,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,50,none,7,1,1
+S1352,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,50,AidData/RAND shared lineage,7,1,1
+S1353,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,50,Bangladesh Submarine Cables accounts,0,0,0
+S1354,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,50,Bangladesh procurement disclosure,7,1,1
+S1355,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,50,World Bank/IDA,7,1,1
+S1356,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,60,none,7,1,1
+S1357,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,60,AidData/RAND shared lineage,7,1,1
+S1358,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,60,Bangladesh Submarine Cables accounts,0,0,0
+S1359,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,60,Bangladesh procurement disclosure,7,1,1
+S1360,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,60,World Bank/IDA,7,1,1
+S1361,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,70,none,7,1,1
+S1362,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,70,AidData/RAND shared lineage,7,1,1
+S1363,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,70,Bangladesh Submarine Cables accounts,0,0,0
+S1364,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,70,Bangladesh procurement disclosure,7,1,1
+S1365,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,70,World Bank/IDA,7,1,1
+S1366,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,80,none,7,1,1
+S1367,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,80,AidData/RAND shared lineage,7,1,1
+S1368,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,80,Bangladesh Submarine Cables accounts,0,0,0
+S1369,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,80,Bangladesh procurement disclosure,7,1,1
+S1370,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,80,World Bank/IDA,7,1,1
+S1371,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,85,none,0,0,0
+S1372,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,85,AidData/RAND shared lineage,0,0,0
+S1373,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,85,Bangladesh Submarine Cables accounts,0,0,0
+S1374,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,85,Bangladesh procurement disclosure,0,0,0
+S1375,T1_T2_T3_separate,strict_core_segment_capital_cost,source_first,85,World Bank/IDA,0,0,0
+S1376,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,50,none,7,1,1
+S1377,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,50,AidData/RAND shared lineage,7,1,1
+S1378,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,0,0,0
+S1379,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,50,Bangladesh procurement disclosure,7,1,1
+S1380,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,50,World Bank/IDA,7,1,1
+S1381,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,60,none,7,1,1
+S1382,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,60,AidData/RAND shared lineage,7,1,1
+S1383,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,0,0,0
+S1384,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,60,Bangladesh procurement disclosure,7,1,1
+S1385,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,60,World Bank/IDA,7,1,1
+S1386,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,70,none,7,1,1
+S1387,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,70,AidData/RAND shared lineage,7,1,1
+S1388,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,0,0,0
+S1389,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,70,Bangladesh procurement disclosure,7,1,1
+S1390,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,70,World Bank/IDA,7,1,1
+S1391,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,80,none,7,1,1
+S1392,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,80,AidData/RAND shared lineage,7,1,1
+S1393,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,0,0,0
+S1394,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,80,Bangladesh procurement disclosure,7,1,1
+S1395,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,80,World Bank/IDA,7,1,1
+S1396,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,85,none,7,1,1
+S1397,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,85,AidData/RAND shared lineage,7,1,1
+S1398,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,0,0,0
+S1399,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,85,Bangladesh procurement disclosure,7,1,1
+S1400,T1_T2_T3_separate,strict_core_segment_capital_cost,no_corroboration_weight,85,World Bank/IDA,7,1,1
+S1401,T1_T2_T3_separate,exclude_mixed_procurement,baseline,50,none,28,7,13
+S1402,T1_T2_T3_separate,exclude_mixed_procurement,baseline,50,AidData/RAND shared lineage,25,4,11
+S1403,T1_T2_T3_separate,exclude_mixed_procurement,baseline,50,Bangladesh Submarine Cables accounts,9,6,6
+S1404,T1_T2_T3_separate,exclude_mixed_procurement,baseline,50,Bangladesh procurement disclosure,28,7,13
+S1405,T1_T2_T3_separate,exclude_mixed_procurement,baseline,50,World Bank/IDA,22,4,9
+S1406,T1_T2_T3_separate,exclude_mixed_procurement,baseline,60,none,28,7,13
+S1407,T1_T2_T3_separate,exclude_mixed_procurement,baseline,60,AidData/RAND shared lineage,25,4,11
+S1408,T1_T2_T3_separate,exclude_mixed_procurement,baseline,60,Bangladesh Submarine Cables accounts,9,6,6
+S1409,T1_T2_T3_separate,exclude_mixed_procurement,baseline,60,Bangladesh procurement disclosure,28,7,13
+S1410,T1_T2_T3_separate,exclude_mixed_procurement,baseline,60,World Bank/IDA,22,4,9
+S1411,T1_T2_T3_separate,exclude_mixed_procurement,baseline,70,none,28,7,13
+S1412,T1_T2_T3_separate,exclude_mixed_procurement,baseline,70,AidData/RAND shared lineage,25,4,11
+S1413,T1_T2_T3_separate,exclude_mixed_procurement,baseline,70,Bangladesh Submarine Cables accounts,9,6,6
+S1414,T1_T2_T3_separate,exclude_mixed_procurement,baseline,70,Bangladesh procurement disclosure,28,7,13
+S1415,T1_T2_T3_separate,exclude_mixed_procurement,baseline,70,World Bank/IDA,22,4,9
+S1416,T1_T2_T3_separate,exclude_mixed_procurement,baseline,80,none,3,3,2
+S1417,T1_T2_T3_separate,exclude_mixed_procurement,baseline,80,AidData/RAND shared lineage,3,3,2
+S1418,T1_T2_T3_separate,exclude_mixed_procurement,baseline,80,Bangladesh Submarine Cables accounts,3,3,2
+S1419,T1_T2_T3_separate,exclude_mixed_procurement,baseline,80,Bangladesh procurement disclosure,3,3,2
+S1420,T1_T2_T3_separate,exclude_mixed_procurement,baseline,80,World Bank/IDA,0,0,0
+S1421,T1_T2_T3_separate,exclude_mixed_procurement,baseline,85,none,0,0,0
+S1422,T1_T2_T3_separate,exclude_mixed_procurement,baseline,85,AidData/RAND shared lineage,0,0,0
+S1423,T1_T2_T3_separate,exclude_mixed_procurement,baseline,85,Bangladesh Submarine Cables accounts,0,0,0
+S1424,T1_T2_T3_separate,exclude_mixed_procurement,baseline,85,Bangladesh procurement disclosure,0,0,0
+S1425,T1_T2_T3_separate,exclude_mixed_procurement,baseline,85,World Bank/IDA,0,0,0
+S1426,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,50,none,28,7,13
+S1427,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,50,AidData/RAND shared lineage,25,4,11
+S1428,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,50,Bangladesh Submarine Cables accounts,9,6,6
+S1429,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,50,Bangladesh procurement disclosure,28,7,13
+S1430,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,50,World Bank/IDA,22,4,9
+S1431,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,60,none,28,7,13
+S1432,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,60,AidData/RAND shared lineage,25,4,11
+S1433,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,60,Bangladesh Submarine Cables accounts,9,6,6
+S1434,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,60,Bangladesh procurement disclosure,28,7,13
+S1435,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,60,World Bank/IDA,22,4,9
+S1436,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,70,none,28,7,13
+S1437,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,70,AidData/RAND shared lineage,25,4,11
+S1438,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,70,Bangladesh Submarine Cables accounts,9,6,6
+S1439,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,70,Bangladesh procurement disclosure,28,7,13
+S1440,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,70,World Bank/IDA,22,4,9
+S1441,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,80,none,25,4,11
+S1442,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,80,AidData/RAND shared lineage,25,4,11
+S1443,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,80,Bangladesh Submarine Cables accounts,6,3,4
+S1444,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,80,Bangladesh procurement disclosure,25,4,11
+S1445,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,80,World Bank/IDA,19,1,7
+S1446,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,85,none,3,3,2
+S1447,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,85,AidData/RAND shared lineage,3,3,2
+S1448,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1449,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,85,Bangladesh procurement disclosure,3,3,2
+S1450,T1_T2_T3_separate,exclude_mixed_procurement,attribution_first,85,World Bank/IDA,0,0,0
+S1451,T1_T2_T3_separate,exclude_mixed_procurement,source_first,50,none,28,7,13
+S1452,T1_T2_T3_separate,exclude_mixed_procurement,source_first,50,AidData/RAND shared lineage,25,4,11
+S1453,T1_T2_T3_separate,exclude_mixed_procurement,source_first,50,Bangladesh Submarine Cables accounts,9,6,6
+S1454,T1_T2_T3_separate,exclude_mixed_procurement,source_first,50,Bangladesh procurement disclosure,28,7,13
+S1455,T1_T2_T3_separate,exclude_mixed_procurement,source_first,50,World Bank/IDA,22,4,9
+S1456,T1_T2_T3_separate,exclude_mixed_procurement,source_first,60,none,28,7,13
+S1457,T1_T2_T3_separate,exclude_mixed_procurement,source_first,60,AidData/RAND shared lineage,25,4,11
+S1458,T1_T2_T3_separate,exclude_mixed_procurement,source_first,60,Bangladesh Submarine Cables accounts,9,6,6
+S1459,T1_T2_T3_separate,exclude_mixed_procurement,source_first,60,Bangladesh procurement disclosure,28,7,13
+S1460,T1_T2_T3_separate,exclude_mixed_procurement,source_first,60,World Bank/IDA,22,4,9
+S1461,T1_T2_T3_separate,exclude_mixed_procurement,source_first,70,none,28,7,13
+S1462,T1_T2_T3_separate,exclude_mixed_procurement,source_first,70,AidData/RAND shared lineage,25,4,11
+S1463,T1_T2_T3_separate,exclude_mixed_procurement,source_first,70,Bangladesh Submarine Cables accounts,9,6,6
+S1464,T1_T2_T3_separate,exclude_mixed_procurement,source_first,70,Bangladesh procurement disclosure,28,7,13
+S1465,T1_T2_T3_separate,exclude_mixed_procurement,source_first,70,World Bank/IDA,22,4,9
+S1466,T1_T2_T3_separate,exclude_mixed_procurement,source_first,80,none,25,4,11
+S1467,T1_T2_T3_separate,exclude_mixed_procurement,source_first,80,AidData/RAND shared lineage,25,4,11
+S1468,T1_T2_T3_separate,exclude_mixed_procurement,source_first,80,Bangladesh Submarine Cables accounts,6,3,4
+S1469,T1_T2_T3_separate,exclude_mixed_procurement,source_first,80,Bangladesh procurement disclosure,25,4,11
+S1470,T1_T2_T3_separate,exclude_mixed_procurement,source_first,80,World Bank/IDA,19,1,7
+S1471,T1_T2_T3_separate,exclude_mixed_procurement,source_first,85,none,3,3,2
+S1472,T1_T2_T3_separate,exclude_mixed_procurement,source_first,85,AidData/RAND shared lineage,3,3,2
+S1473,T1_T2_T3_separate,exclude_mixed_procurement,source_first,85,Bangladesh Submarine Cables accounts,3,3,2
+S1474,T1_T2_T3_separate,exclude_mixed_procurement,source_first,85,Bangladesh procurement disclosure,3,3,2
+S1475,T1_T2_T3_separate,exclude_mixed_procurement,source_first,85,World Bank/IDA,0,0,0
+S1476,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,50,none,28,7,13
+S1477,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,50,AidData/RAND shared lineage,25,4,11
+S1478,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,50,Bangladesh Submarine Cables accounts,9,6,6
+S1479,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,50,Bangladesh procurement disclosure,28,7,13
+S1480,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,50,World Bank/IDA,22,4,9
+S1481,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,60,none,28,7,13
+S1482,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,60,AidData/RAND shared lineage,25,4,11
+S1483,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,60,Bangladesh Submarine Cables accounts,9,6,6
+S1484,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,60,Bangladesh procurement disclosure,28,7,13
+S1485,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,60,World Bank/IDA,22,4,9
+S1486,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,70,none,28,7,13
+S1487,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,70,AidData/RAND shared lineage,25,4,11
+S1488,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,70,Bangladesh Submarine Cables accounts,9,6,6
+S1489,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,70,Bangladesh procurement disclosure,28,7,13
+S1490,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,70,World Bank/IDA,22,4,9
+S1491,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,80,none,28,7,13
+S1492,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,80,AidData/RAND shared lineage,25,4,11
+S1493,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,80,Bangladesh Submarine Cables accounts,9,6,6
+S1494,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,80,Bangladesh procurement disclosure,28,7,13
+S1495,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,80,World Bank/IDA,22,4,9
+S1496,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,85,none,25,4,11
+S1497,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,85,AidData/RAND shared lineage,25,4,11
+S1498,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,85,Bangladesh Submarine Cables accounts,6,3,4
+S1499,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,85,Bangladesh procurement disclosure,25,4,11
+S1500,T1_T2_T3_separate,exclude_mixed_procurement,no_corroboration_weight,85,World Bank/IDA,19,1,7

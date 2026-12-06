@@ -1,0 +1,16 @@
+bucket,tier,measure_family,currency,price_basis,amount,observations,projects
+EDGE_2025_contract_BDT,T2,signed_procurement,BDT,reported contract currency,130008745.07,2,1
+EDGE_2025_contract_USD,T2,signed_procurement,USD,reported contract currency,20680835.11,3,1
+IPFF_T2_facility_disbursement_USD_reported,T2,facility_disbursement,USD_reported,reported USD equivalent,3450000,1,1
+IPFF_T2_project_cost_USD_reported,T2,project_cost,USD_reported,reported USD equivalent,15710000,1,1
+IPFF_T3_facility_disbursement_USD_reported,T3,facility_disbursement,USD_reported,reported USD equivalent,56880000,2,2
+IPFF_T3_project_cost_USD_reported,T3,project_cost,USD_reported,reported USD equivalent,129080000,2,2
+SMW6_bank_commission_BDT,T3,bank_commission,BDT,reported,3267150,1,1
+SMW6_core_segment_capital_cost_BDT,T3,core_segment_capital_cost,BDT,reported,8726451442,7,1
+SMW6_customs_duty_vat_BDT,T3,customs_duty_vat,BDT,reported,36993445,1,1
+SMW6_functional_building_BDT,T3,functional_building,BDT,reported,21520833,1,1
+SMW6_government_development_loan_receipt_BDT,T3,government_development_loan_receipt,BDT,reported,2926900000,4,1
+SMW6_government_equity_money_receipt_BDT,T3,government_equity_money_receipt,BDT,reported,1522360790,4,1
+SMW6_mou_cost_BDT,T3,mou_cost,BDT,reported,4048086,1,1
+selected_GCDF_original_CNY_T2,T2,commitment,CNY,original currency,945551000.0,1,1
+selected_GCDF_original_CNY_T3,T3,commitment,CNY,original currency,2589901939.09,2,2
